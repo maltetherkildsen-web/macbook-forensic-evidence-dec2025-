@@ -1,0 +1,116 @@
+================================================================================
+                        BEVIS-DOKUMENT
+                  Hændelsesrapport - Boot Image Aktivitet
+================================================================================
+
+Dato for hændelse:    22. december 2025
+Tidspunkt:            ca. 03:14 - 03:50
+Enhed:                MacBook tilhørende Malte Therkildsen
+iCloud-konto:         malte.therkildsen1@icloud.com
+
+================================================================================
+                        OBSERVEREDE HÆNDELSER
+================================================================================
+
+1. SYSTEM SLEEP/WAKE CYKLUS
+   Tidspunkt: 03:14:51
+   
+   Systemet gik i dvale (S2R - Suspend to RAM) og vågnede igen.
+   Log-uddrag:
+   - "pmu go hib (0x7)" - PMU hibernate kommando
+   - "arm_cpu_init(): cpu 0 online" - CPU'er genstartes efter wake
+
+2. BOOT-IMAGE NVRAM SLETNING
+   Tidspunkt: 03:30:06.634976
+   
+   KRITISK OBSERVATION:
+   "[System Event] [INFO] [Subsystem: nvram] [Event: delete] boot-image"
+   
+   Dette gentages ved 03:30:06.757990
+   
+   BETYDNING: 
+   - "boot-image" i NVRAM bruges typisk til at specificere alternative 
+     boot-kilder (f.eks. Target Disk Mode, Recovery, ekstern boot)
+   - Sletning af boot-image kan indikere:
+     a) Et forsøg på at boote fra alternativ kilde blev afsluttet
+     b) Systemet ryddede op efter en boot-relateret operation
+     c) Nogen forsøgte at ændre boot-konfigurationen
+
+3. USB-C PORT AKTIVITET
+   Tidspunkt: 03:30:06
+   
+   Betydelig USB-C port aktivitet observeret:
+   - "Port-USB-C@1: CC" - Handling metadata changes
+   - "Port-USB-C@2: CC" - Handling metadata changes
+   - "AppleT8112USBXDCI@0: system wake"
+   - "AppleT8112USBXDCI@1: system wake"
+
+4. SIKKERHEDSSTATUS VED UNDERSØGELSESTIDSPUNKT
+   
+   Remote Login:           Fra (Off)
+   Remote Apple Events:    Fra (Off)
+   Find My aktivitet:      findmybeaconingd aktiv
+
+================================================================================
+                        TEKNISK ANALYSE
+================================================================================
+
+NVRAM boot-image sletning sker typisk når:
+
+1. Target Disk Mode afsluttes
+2. Recovery Mode boot afbrydes
+3. Ekstern boot-enhed fjernes
+4. Boot-konfiguration nulstilles
+
+Kombinationen af:
+- System wake fra dvale (03:14:51)
+- boot-image sletning (03:30:06)
+- USB-C port aktivitet
+
+KAN indikere at nogen forsøgte at:
+- Tilslutte en ekstern boot-enhed
+- Aktivere Target Disk Mode
+- Boote til Recovery
+
+Dog blev boot-image SLETTET, hvilket betyder at:
+- Operationen enten blev afbrudt
+- Eller systemet ryddede op efter en mislykket/afsluttet operation
+
+================================================================================
+                        FORBUNDET BLUETOOTH-ENHED
+================================================================================
+
+Magic Mouse (Apple):
+- MAC-adresse: 18:3F:70:E4:1E:18
+- Firmware: 3.1.1
+- Sidst set: 120.44 dage siden (ikke forbundet på hændelsestidspunktet)
+
+================================================================================
+                        KONKLUSION
+================================================================================
+
+Logfilerne viser aktivitet relateret til boot-image NVRAM variablen den 
+22. december 2025 omkring kl. 03:30. Dette kan indikere et forsøg på at 
+ændre boot-konfigurationen eller tilslutte en ekstern boot-enhed.
+
+Der er IKKE direkte bevis for succesfuld uautoriseret adgang, men 
+aktiviteten er usædvanlig for normale driftsforhold kl. 03:30 om natten.
+
+================================================================================
+                        YDERLIGERE UNDERSØGELSE ANBEFALES
+================================================================================
+
+Kør følgende kommandoer for mere information:
+
+1. Fuld boot-historik:
+   log show --predicate 'eventMessage contains "boot"' --start "2025-12-22" --end "2025-12-23"
+
+2. Sikkerhedshændelser:
+   log show --predicate 'subsystem == "com.apple.securityd"' --start "2025-12-22 03:00:00" --end "2025-12-22 04:00:00"
+
+3. Login-forsøg:
+   last | head -20
+
+================================================================================
+Dokument genereret: $(date)
+================================================================================

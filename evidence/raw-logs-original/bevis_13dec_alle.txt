@@ -1,0 +1,586 @@
+Timestamp                       Thread     Type        Activity             PID    TTL  
+2025-12-13 06:07:20.863473+0100 0x515785   Default     0x0                  28606  0    fontd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a30df40] invalidated because the client process (pid 72077) either cancelled the connection or exited
+2025-12-13 06:07:20.914308+0100 0x523a27   Default     0x122d4d7            64710  0    extensionkitservice: (ExtensionFoundation) [com.apple.extensionkit:launch] Configuring RBSLaunchContext for extension: `<private>`
+2025-12-13 06:07:21.269607+0100 0x5157b4   Default     0x123edeb            64875  0    CoreLocationAgent: #persistent not forwarding this registration to locationd. clientUUID: 9B171094-AD71-4C45-8117-BABBAAB27CBF.
+2025-12-13 06:07:21.270098+0100 0x5157b4   Default     0x123eee1            64875  0    CoreLocationAgent: #persistent not forwarding this registration to locationd. clientUUID: 52A35847-FAEC-4FB3-8C58-DDE1CD923A16.
+2025-12-13 06:07:22.217572+0100 0x523a9a   Default     0x122d4d7            28606  0    fontd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a30df40] activating connection: mach=false listener=false peer=true name=com.apple.fonts.peer[72978].0x77a30df40
+2025-12-13 06:07:22.287156+0100 0x523213   Default     0x0                  28500  3    identityservicesd: (Accounts) [com.apple.accounts:core] "The connection to ACDAccountStore was invalidated."
+2025-12-13 06:07:22.422507+0100 0x18fe23   Info        0x1224d2f            28574  4    imagent: (SyncedDefaults) [com.apple.kvs:Connection] Returning object (from cache) for key <(<mask.hash: 'FZci83wD6LOnSy1vuakSmA=='>)> = <(<mask.hash: 'oHswz2XSd+80Znd0JfhETA=='>)> in store <(com.apple.messages.syncedsettings)>
+2025-12-13 06:07:22.424521+0100 0x18fe23   Info        0x123f251            28574  4    imagent: (SyncedDefaults) [com.apple.kvs:Connection] Returning object (from cache) for key <(<mask.hash: 'xZm7eBjsAC2jJN6J1cFrTQ=='>)> = <(<mask.hash: 'oHswz2XSd+80Znd0JfhETA=='>)> in store <(com.apple.messages.syncedsettings)>
+2025-12-13 06:07:23.679388+0100 0x5220a9   Fault       0x123572c            781    14   SubmitDiagInfo: Received empty tasking blob for ID: 55aace98-efa2-4398-b93d-e143a7e9edec
+2025-12-13 06:07:23.712687+0100 0x5220a9   Default     0x0                  781    7    SubmitDiagInfo: (OSAnalyticsPrivate) [com.apple.osanalytics.daFlow:reports] Initiating submission for 'Primary' optIn: IN
+2025-12-13 06:07:26.226322+0100 0x5220a9   Default     0x0                  781    7    SubmitDiagInfo: (OSAnalytics) [com.apple.osanalytics.daFlow:reports] Retiring (211) submitted '/Library/Logs/DiagnosticReports/Retired/Analytics-2025-12-13-010139.core_analytics': success
+2025-12-13 06:07:26.403273+0100 0x5220a9   Default     0x0                  781    7    SubmitDiagInfo: (OSAnalyticsPrivate) [com.apple.osanalytics.daFlow:reports] Submission Result: SUCCESS after 2 job(s), elapsed time 2.68 s
+2025-12-13 06:07:26.425562+0100 0x520410   Default     0x123f763            64918  0    AssetCache: (libxpc.dylib) [com.apple.xpc:connection] [0xb2c120140] activating connection: mach=false listener=false peer=true name=com.apple.AssetCacheC.builtin.peer[65020].0xb2c120140
+2025-12-13 06:07:26.429114+0100 0x520410   Default     0x0                  64918  0    AssetCache: (libxpc.dylib) [com.apple.xpc:connection] [0xb2c120140] invalidated because the client process (pid 65020) either cancelled the connection or exited
+2025-12-13 06:07:26.560799+0100 0x523b63   Default     0x1211238            65887  0    XProtectUpdateService: (CloudKit) [com.apple.cloudkit:OP] Finished operation <CKFetchRecordsOperation: 0xbfa240000; databaseScope=Public, operationID=64F90CD9DDD11DC9, resolvedConfig={ timeoutForRequest=60, timeoutForResource=300, flags=preferAnon }, qos=Utility, stateFlags=executing, <private>>
+2025-12-13 06:07:26.561076+0100 0x523b63   Default     0x1211238            65887  0    XProtectUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xbfa13da40] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 06:07:26.561109+0100 0x523b63   Default     0x1211238            65887  0    XProtectUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xbfa13dcc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 06:07:26.561180+0100 0x523b63   Activity    0x1211239            65887  0    XProtectUpdateService: (CloudKit) client/submit-event-metric
+2025-12-13 06:07:26.565797+0100 0x523b62   Default     0x0                  65887  0    XProtectUpdateService: [com.apple.security.XProtectFramework.XProtectUpdateService:UpdateService] Update finished with Already up to date
+2025-12-13 06:07:26.566039+0100 0x523b62   Default     0x0                  65887  0    XProtectUpdateService: [com.apple.security.XProtectFramework.XProtectUpdateService:UpdateService] Returning Error Domain=XProtectUpdateError Code=3 UserInfo={NSLocalizedDescription=<private>} and <private>
+2025-12-13 06:22:48.782480+0100 0x0        Timesync    0x0                  0      0    === system wallclock time adjusted
+2025-12-13 06:22:50.807366+0100 0x523a5e   Default     0x0                  42289  0    managedcorespotlightd: (DataDeliveryServices) [com.apple.DataDeliveryServices:Default] User info in callback: (null)
+2025-12-13 06:22:50.807694+0100 0x523a5e   Default     0x0                  42289  0    managedcorespotlightd: (DataDeliveryServices) [com.apple.DataDeliveryServices:Default] Observed asset change notification: <private>, type: <private>
+2025-12-13 06:22:50.807810+0100 0x523a5e   Default     0x0                  42289  0    managedcorespotlightd: (DataDeliveryServices) [com.apple.DataDeliveryServices:Default] Asked to clear cache for asset type: <private>
+2025-12-13 06:22:50.808068+0100 0x523a5e   Default     0x0                  42289  0    managedcorespotlightd: (SpotlightResources) [com.apple.spotlight.resources:Assets] Got updated assets from DDS for <private>
+2025-12-13 06:38:10.708884+0100 0x523a9c   Default     0x0                  28491  7    secd: [com.apple.security.keychain.sharing:KCSharingSyncController] Setting up maintenance operation to run now or after unlock
+2025-12-13 06:38:10.708894+0100 0x523a9c   Default     0x0                  28491  7    secd: [com.apple.security.keychain.sharing:KCSharingSyncController] Not setting up maintenance: have extant operation
+2025-12-13 06:38:10.708913+0100 0x523a9c   Error       0x0                  28491  7    secd: [com.apple.security.keychain.sharing:KCSharingPerformMaintenance] Failed to stage missed outgoing changes with error=Error Domain=KCSharingErrorDomain Code=37 "An operation of this type is already enqueued"
+2025-12-13 06:38:10.712136+0100 0x523d70   Default     0x0                  28491  7    secd: [com.apple.security.keychain.sharing:KCSharingSyncController] Performing KCSharing maintenance now
+2025-12-13 06:38:11.199917+0100 0x190086   Error       0x0                  28628  0    Dock: [com.apple.dock:app-state-handler] Launch notification lack value for foreground type key
+2025-12-13 06:38:11.342991+0100 0x52076f   Activity    0x11d9a2c            28558  0    sharedfilelistd: (Security) SecKeyVerifySignature
+2025-12-13 06:38:11.343242+0100 0x52076f   Activity    0x11d9a2d            28558  0    sharedfilelistd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 06:38:11.346062+0100 0x52076f   Default     0x1240517            28558  0    sharedfilelistd: (libxpc.dylib) [com.apple.xpc:connection] [0x97207d180] activating connection: mach=false listener=false peer=true name=com.apple.coreservices.sharedfilelistd.xpc.peer[73011].0x97207d180
+2025-12-13 06:38:11.347433+0100 0x523da5   Activity    0x11d9a2e            28558  0    sharedfilelistd: (Security) SecKeyVerifySignature
+2025-12-13 06:38:11.347596+0100 0x523da5   Activity    0x11d9a2f            28558  0    sharedfilelistd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 06:38:12.163929+0100 0x5207f9   Default     0x0                  28481  8    nsurlsessiond: (DuetActivityScheduler) [com.apple.duetactivityscheduler:client] SUBMITTING: com.apple.CFNetwork-cc-28481-279-Task <DBB552B7-BBDA-4D45-A1D8-A37053C8B1CF>.<33>:B58A7F
+2025-12-13 06:38:12.163969+0100 0x5207f9   Default     0x0                  28481  8    nsurlsessiond: (DuetActivityScheduler) [com.apple.duetactivityscheduler:submissionManager] Have submitted to daemon 1 activities in group NSURLSessionBackgroundPoolName
+2025-12-13 06:55:48.049642+0100 0x51f318   Default     0x0                  65343  0    betaenrollmentagent: (libxpc.dylib) [com.apple.xpc.activity:Client] _xpc_activity_set_state: com.apple.betaenrollment.verify (0xb980b0280), 5
+2025-12-13 06:55:48.049660+0100 0x51f318   Default     0x0                  65343  0    betaenrollmentagent: (libxpc.dylib) [com.apple.xpc.activity:Client] _xpc_activity_set_state: send new state to CTS: com.apple.betaenrollment.verify (0xb980b0280), 5
+2025-12-13 06:55:48.051353+0100 0x51f318   Default     0x0                  65343  0    betaenrollmentagent: (libxpc.dylib) [com.apple.xpc.activity:Client] _xpc_activity_set_state_from_cts: com.apple.betaenrollment.verify (0xb980b0280), set activity state to 1
+2025-12-13 06:55:48.051364+0100 0x51f318   Default     0x0                  65343  0    betaenrollmentagent: (libxpc.dylib) [com.apple.xpc.activity:Client] _xpc_activity_end_running: com.apple.betaenrollment.verify (0xb980b0280) seqno: 0.
+2025-12-13 06:55:49.443903+0100 0x523ec0   Default     0x0                  42289  0    managedcorespotlightd: (DataDeliveryServices) [com.apple.DataDeliveryServices:Default] User info in callback: (null)
+2025-12-13 06:55:49.444009+0100 0x523ec0   Default     0x0                  42289  0    managedcorespotlightd: (DataDeliveryServices) [com.apple.DataDeliveryServices:Default] Observed asset change notification: <private>, type: <private>
+2025-12-13 06:55:49.444055+0100 0x523ccf   Default     0x0                  42289  0    managedcorespotlightd: (DataDeliveryServices) [com.apple.DataDeliveryServices:Default] Asked to clear cache for asset type: <private>
+2025-12-13 06:55:49.444083+0100 0x523ccf   Default     0x0                  42289  0    managedcorespotlightd: (SpotlightResources) [com.apple.spotlight.resources:Assets] Got updated assets from DDS for <private>
+2025-12-13 07:13:45.756811+0100 0x0        Timesync    0x0                  0      0    === system wallclock time adjusted
+2025-12-13 07:13:49.589881+0100 0x523da5   Default     0x0                  28558  0    sharedfilelistd: (libxpc.dylib) [com.apple.xpc:connection] [0x97207d180] invalidated because the client process (pid 73011) either cancelled the connection or exited
+2025-12-13 07:14:05.935188+0100 0x4d1c06   Default     0x0                  67260  0    itunescloudd: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 07:14:05.935214+0100 0x4d1c06   Default     0x0                  67260  0    itunescloudd: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 07:14:05.947070+0100 0x524033   Default     0x0                  65242  0    storekitagent: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 07:14:05.947259+0100 0x524033   Default     0x0                  65242  0    storekitagent: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 07:14:05.947879+0100 0x524038   Default     0x0                  65405  0    symptomsd-diag: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 07:14:05.948082+0100 0x524037   Default     0x0                  65405  0    symptomsd-diag: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 07:14:06.817194+0100 0x524038   Default     0x0                  65405  0    symptomsd-diag: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 07:14:07.308153+0100 0x524032   Default     0x0                  65242  0    storekitagent: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 07:14:07.310939+0100 0x4d1c06   Default     0x0                  67260  0    itunescloudd: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 07:14:13.142709+0100 0x52405f   Default     0x0                  28668  3    passd: (Accounts) [com.apple.accounts:core] "The connection to ACDAccountStore was invalidated."
+2025-12-13 07:14:23.971102+0100 0x190086   Error       0x0                  28628  0    Dock: [com.apple.dock:app-state-handler] Launch notification lack value for foreground type key
+2025-12-13 07:49:40.511476+0100 0x522dbf   Default     0x0                  65215  0    storagekitd: (libxpc.dylib) [com.apple.xpc:connection] [0xbf4151a40] activating connection: mach=false listener=false peer=true name=com.apple.storagekitd.dm.peer[73048].0xbf4151a40
+2025-12-13 07:49:40.512395+0100 0x522dbf   Default     0x0                  65215  0    storagekitd: (libxpc.dylib) [com.apple.xpc:connection] [0xbf4151a40] invalidated because the client process (pid 73048) either cancelled the connection or exited
+2025-12-13 07:49:41.079175+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a070600] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@1v3
+2025-12-13 07:49:41.079629+0100 0x5243c6   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a070500] activating connection: mach=true listener=false peer=false name=com.apple.metadata.mds
+2025-12-13 07:49:41.080297+0100 0x52041b   Activity    0x124396d            64919  0    installd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:41.080370+0100 0x52041b   Activity    0x124396e            64919  0    installd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:41.080417+0100 0x52041b   Activity    0x124396f            64919  0    installd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 07:49:41.080909+0100 0x5243c6   Error       0x0                  64919  0    installd: (Metadata) [com.apple.metadata:Metadata] unable to get a dev_t for store 1795162192.
+2025-12-13 07:49:41.080933+0100 0x52041b   Activity    0x12439d0            64919  0    installd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:41.081204+0100 0x52041b   Activity    0x12439d1            64919  0    installd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 07:49:41.082000+0100 0x52041b   Default     0x0                  64919  0    installd: (Security) [com.apple.securityd:SecError] Trust evaluate failure: [leaf ExtendedKeyUsage] [ca1 IntermediateEKU]
+2025-12-13 07:49:41.082027+0100 0x52041b   Activity    0x12439d2            64919  0    installd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 07:49:41.082671+0100 0x52041b   Activity    0x12439d3            64919  0    installd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:41.082781+0100 0x52041b   Activity    0x12439d4            64919  0    installd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 07:49:41.083381+0100 0x52041b   Activity    0x12439d5            64919  0    installd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:41.083547+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a100140] activating connection: mach=true listener=false peer=false name=com.apple.security.syspolicy.exec
+2025-12-13 07:49:41.091266+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a100140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:41.091554+0100 0x52041b   Activity    0x12439d6            64919  0    installd: (libsystem_info.dylib) Retrieve Group by ID
+2025-12-13 07:49:41.095510+0100 0x52041b   Activity    0x12439d7            64919  0    installd: (CoreFoundation) Loading Preferences From System CFPrefsD
+2025-12-13 07:49:41.250072+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a3febc0] activating connection: mach=false listener=false peer=false name=com.apple.package-script-service
+2025-12-13 07:49:41.266737+0100 0x5243cb   Activity    0x12439d8            64919  0    installd: (libsystem_trace.dylib) Activity for state dumps
+2025-12-13 07:49:41.628278+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a3febc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:41.663915+0100 0x5243cb   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a100000] invalidated because the client process (pid 73048) either cancelled the connection or exited
+2025-12-13 07:49:41.712420+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a1017c0] activating connection: mach=true listener=false peer=false name=com.apple.security.syspolicy.exec
+2025-12-13 07:49:41.769148+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a1017c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:41.849940+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 mod date changed from Wed Nov 12 19:16:23 2025 to Wed Dec 10 09:00:00 2025
+2025-12-13 07:49:41.849944+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 node has changed
+2025-12-13 07:49:41.850098+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 mod date changed from Wed Nov 12 19:16:23 2025 to Wed Dec 10 09:00:00 2025
+2025-12-13 07:49:41.850099+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 node has changed
+2025-12-13 07:49:41.850425+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 mod date changed from Wed Nov 12 19:16:23 2025 to Wed Dec 10 09:00:00 2025
+2025-12-13 07:49:41.850426+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 node has changed
+2025-12-13 07:49:41.932000+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a101040] activating connection: mach=false listener=false peer=false name=com.apple.package-script-service
+2025-12-13 07:49:41.951537+0100 0x523faa   Default     0x0                  675    2    filecoordinationd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:41.951695+0100 0x523e2e   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:41.951907+0100 0x524213   Default     0x0                  473    2    symptomsd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:41.952273+0100 0x524057   Default     0x0                  318    2    systemstats: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:41.954440+0100 0x52367a   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:registration] LSFORBN: Caller wants reinitialization, updated store from generation 1626205 to 1626408
+2025-12-13 07:49:41.955551+0100 0x51fdce   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 mod date changed from Wed Nov 12 19:16:23 2025 to Wed Dec 10 09:00:00 2025
+2025-12-13 07:49:41.955552+0100 0x51fdce   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 node has changed
+2025-12-13 07:49:41.955669+0100 0x51fdce   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 mod date changed from Wed Nov 12 19:16:23 2025 to Wed Dec 10 09:00:00 2025
+2025-12-13 07:49:41.955669+0100 0x51fdce   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f20 node has changed
+2025-12-13 07:49:41.991727+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:41.991870+0100 0x51fdce   Error       0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:registration] Failed to get unit 8024 from store <private>
+2025-12-13 07:49:42.428054+0100 0x190086   Error       0x0                  28628  0    Dock: [com.apple.dock:app-state-handler] Launch notification lack value for foreground type key
+2025-12-13 07:49:42.566910+0100 0x4bb339   Default     0x0                  65879  2    Updater: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.566968+0100 0x521324   Default     0x0                  28536  2    Spark Desktop: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.567641+0100 0x524053   Default     0x0                  59501  2    Arc: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.569280+0100 0x520283   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.569777+0100 0x524139   Default     0x0                  28574  2    imagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.569839+0100 0x52347d   Default     0x0                  28495  2    ControlCenter: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.570163+0100 0x51fdce   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.570244+0100 0x523bb7   Default     0x0                  28650  2    com.apple.CloudDocs.iCloudDriveFileProvider: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.570300+0100 0x5240b2   Default     0x0                  28628  2    Dock: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.570810+0100 0x52413a   Default     0x0                  28491  2    secd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.570849+0100 0x524331   Default     0x0                  28482  2    usernoted: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.571307+0100 0x4d78d2   Default     0x0                  28716  2    UserNotificationCenter: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.571416+0100 0x5240a3   Default     0x0                  28481  2    nsurlsessiond: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.572050+0100 0x524137   Default     0x0                  28630  2    Finder: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.572407+0100 0x522d31   Default     0x0                  28652  2    Spotlight: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.580553+0100 0x520758   Default     0x0                  858    2    mdbulkimport: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.587803+0100 0x524202   Default     0x0                  64711  2    networkserviceproxy: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.594274+0100 0x523f81   Default     0x0                  28558  2    sharedfilelistd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.595040+0100 0x524016   Default     0x0                  64459  2    callservicesd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.599362+0100 0x524058   Default     0x0                  54645  2    ContextStoreAgent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.601378+0100 0x5241f0   Default     0x0                  50933  2    tccd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.615596+0100 0x52405f   Default     0x0                  28668  2    passd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.620709+0100 0x523b99   Default     0x0                  56610  2    tipsd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.627521+0100 0x4ab4a0   Default     0x0                  28539  2    Preview: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.628416+0100 0x51e275   Default     0x0                  57152  2    System Settings: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.647680+0100 0x524137   Default     0x0                  28630  2    Finder: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.697471+0100 0x52448b   Default     0x1243c2f            73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] effectiveItemDisposition: appURL=(null), type=legacy daemon, url=file:///Library/LaunchDaemons/com.box.desktop.autoupdater.plist, config={
+    BTMConfigArguments =     (
+        "/Library/Application Support/Box/Box/Autoupdater/Box Autoupdater.app/Contents/MacOS/Box Autoupdater"
+    );
+    BTMConfigBundleIdentifiers =     (
+    );
+    BTMConfigExecutablePath = "/Library/Application Support/Box/Box/Autoupdater/Box Autoupdater.app/Contents/MacOS/Box Autoupdater";
+    BTMConfigLabel = "com.box.desktop.autoupdater";
+}
+2025-12-13 07:49:42.698724+0100 0x52448b   Default     0x1243e80            73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] registerLaunchItem: uid=0, type=legacy daemon, bundleURL=(null), url=<private>, config=<private>
+2025-12-13 07:49:42.698831+0100 0x52448b   Default     0x1243e80            73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] registerLaunchItem: found existing item: uuid=AD7ABCCA-3DFC-4799-9AD6-44F4DFAF87CD, name=com.microsoft.autoupdate.helper, type=legacy daemon, disposition=[enabled, allowed, visible, notified], identifier=16.com.microsoft.autoupdate.helper, url=file:///Library/LaunchDaemons/com.microsoft.autoupdate.helper.plist
+2025-12-13 07:49:42.698865+0100 0x52448b   Default     0x1243e80            73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] registerLaunchItem: checking for an updated legacy agent or daemon item: uuid=AD7ABCCA-3DFC-4799-9AD6-44F4DFAF87CD, name=com.microsoft.autoupdate.helper, type=legacy daemon, disposition=[enabled, allowed, visible, notified], identifier=16.com.microsoft.autoupdate.helper, url=file:///Library/LaunchDaemons/com.microsoft.autoupdate.helper.plist
+2025-12-13 07:49:42.699513+0100 0x52448b   Default     0x1243e81            73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] effectiveItemDisposition: appURL=(null), type=legacy daemon, url=file:///Library/LaunchDaemons/com.microsoft.autoupdate.helper.plist, config={
+    BTMConfigArguments =     (
+    );
+    BTMConfigBundleIdentifiers =     (
+    );
+    BTMConfigExecutablePath = "/Library/PrivilegedHelperTools/com.microsoft.autoupdate.helper";
+    BTMConfigLabel = "com.microsoft.autoupdate.helper";
+}
+2025-12-13 07:49:42.700345+0100 0x52448b   Default     0x0                  73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] -[BTMManagerService launchdDidScanPath:reply:]: /Library/LaunchDaemons
+2025-12-13 07:49:42.781444+0100 0x506573   Default     0x0                  57159  0    VPN: (libxpc.dylib) [com.apple.xpc:connection] [0x60000104c1e0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2025-12-13 07:49:42.781562+0100 0x506573   Default     0x0                  57159  0    VPN: (libxpc.dylib) [com.apple.xpc:connection] [0x60000104c1e0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:42.827676+0100 0x5244fb   Activity    0x1243ec0            73125  0    SetStoreUpdateService: (libsystem_info.dylib) Retrieve User by ID
+2025-12-13 07:49:42.833647+0100 0x5244fb   Activity    0x1243ec1            73125  0    SetStoreUpdateService: (libsystem_info.dylib) Membership API: translate identifier
+2025-12-13 07:49:42.927506+0100 0x520283   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 07:49:42.932666+0100 0x52070b   Default     0x1243bf5            65908  0    trustd: (libxpc.dylib) [com.apple.xpc:connection] [0x6b80d0000] activating connection: mach=false listener=false peer=true name=com.apple.trustd.agent.peer[73090].0x6b80d0000
+2025-12-13 07:49:42.935098+0100 0x524500   Default     0x0                  65908  0    trustd: [com.apple.securityd:pinningQA] could not enable test hierarchy: no UAT pinning preferences set
+2025-12-13 07:49:42.936202+0100 0x52070b   Default     0x1243bf5            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:42.936392+0100 0x52070b   Activity    0xfc3607             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:42.936698+0100 0x52070b   Activity    0xfc3608             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:42.949193+0100 0x52070b   Activity    0xfc3609             65908  0    trustd: (libsystem_info.dylib) Membership API: translate identifier
+2025-12-13 07:49:42.965607+0100 0x52070b   Activity    0xfc360a             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:42.966022+0100 0x52070b   Activity    0xfc360b             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:42.966181+0100 0x52070b   Activity    0xfc360c             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:42.966646+0100 0x52070b   Default     0x1243bfa            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:42.966690+0100 0x52070b   Default     0x1243bfa            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:42.966719+0100 0x52070b   Default     0x1243bfa            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:43.000618+0100 0x190086   Activity    0xf72b3c             28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.001375+0100 0x5244c7   Activity    0xec8d42             858    0    mdbulkimport: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.002997+0100 0x190086   Activity    0xf72b3d             28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.004142+0100 0x524492   Default     0xf72b3d             73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] -[BTMManagerService listener:shouldAcceptNewConnection:]: connection=<NSXPCConnection: 0xaaa0ecaa0> connection from pid 28628 on mach service named com.apple.backgroundtaskmanagement
+2025-12-13 07:49:43.005157+0100 0x52070b   Default     0x1243bfd            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:43.005269+0100 0x52070b   Activity    0xfc360d             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:43.005421+0100 0x52070b   Activity    0xfc360e             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:43.008553+0100 0x524492   Default     0xf72b3d             73105  0    backgroundtaskmanagementd: (libxpc.dylib) [com.apple.xpc:connection] [0xaaa1983c0] activating connection: mach=false listener=false peer=true name=com.apple.backgroundtaskmanagement.peer[28628].0xaaa1983c0
+2025-12-13 07:49:43.008818+0100 0x52448b   Default     0xf72b3d             73105  0    backgroundtaskmanagementd: (libxpc.dylib) [com.apple.xpc:connection] [0xaaa198280] activating connection: mach=true listener=false peer=false name=com.apple.backgroundtaskmanagement
+2025-12-13 07:49:43.009034+0100 0x52448b   Default     0xf72b3d             73105  0    backgroundtaskmanagementd: (libxpc.dylib) [com.apple.xpc:connection] [0xaaa198280] failed to do a bootstrap look-up: xpc_error=[159: Unknown error: 159]
+2025-12-13 07:49:43.009038+0100 0x52448b   Default     0xf72b3d             73105  0    backgroundtaskmanagementd: (libxpc.dylib) [com.apple.xpc:connection] [0xaaa198280] invalidated after a failed init
+2025-12-13 07:49:43.009089+0100 0x52070b   Activity    0xfc360f             65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:43.009284+0100 0x52070b   Activity    0x1243f50            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:43.009357+0100 0x52070b   Activity    0x1243f51            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 07:49:43.009527+0100 0x52070b   Default     0x1243bff            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:43.009542+0100 0x52070b   Default     0x1243bff            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:43.009556+0100 0x52070b   Default     0x1243bff            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 07:49:43.103171+0100 0x5244fb   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4100] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2025-12-13 07:49:43.104627+0100 0x524504   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4000] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2025-12-13 07:49:43.120453+0100 0x5244fb   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0x1049e7980] activating connection: mach=false listener=true peer=false name=com.apple.SetStoreUpdateService
+2025-12-13 07:49:43.132290+0100 0x524504   Default     0x1243c2c            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0x1049e7ba0] activating connection: mach=false listener=false peer=true name=com.apple.SetStoreUpdateService.peer[63146].0x1049e7ba0
+2025-12-13 07:49:43.144859+0100 0x524504   Activity    0x1243ec2            73125  0    SetStoreUpdateService: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 07:49:43.144930+0100 0x524504   Activity    0x1243ec3            73125  0    SetStoreUpdateService: (BiomeFoundation) Proxying connection through caller
+2025-12-13 07:49:43.148306+0100 0x524504   Default     0x1243ec3            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] activating connection: mach=false listener=false peer=false name=(anonymous)
+2025-12-13 07:49:43.157954+0100 0x524504   Default     0x1243c2c            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:43.493424+0100 0x190086   Activity    0xf72b3e             28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.493510+0100 0x52448d   Activity    0x1243df0            73105  0    backgroundtaskmanagementd: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.494129+0100 0x520758   Activity    0xec8d43             858    0    mdbulkimport: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.494550+0100 0x52448b   Activity    0x1243df1            73105  0    backgroundtaskmanagementd: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.495521+0100 0x190086   Activity    0xf72b3f             28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.495671+0100 0x5244c7   Activity    0xec8d44             858    0    mdbulkimport: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.495903+0100 0x190086   Activity    0x1244010            28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.497233+0100 0x190086   Activity    0x1244011            28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.508221+0100 0x524508   Default     0x1243c2c            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4200] activating connection: mach=true listener=false peer=false name=com.apple.cascade.SetChangeRelayService
+2025-12-13 07:49:43.510521+0100 0x524508   Default     0x1243c2c            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4200] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:43.510768+0100 0x523f38   Default     0x1243c2c            65817  3    biomesyncd: (CascadeSets) [com.apple.Biome:BiomeCascade] Handling xpc_event
+2025-12-13 07:49:43.653210+0100 0x524508   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0x1049e7ba0] invalidated because the client process (pid 63146) either cancelled the connection or exited
+2025-12-13 07:49:43.988735+0100 0x520758   Activity    0xec8d45             858    0    mdbulkimport: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.989046+0100 0x190086   Activity    0x1244012            28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.989465+0100 0x524492   Activity    0x1243df2            73105  0    backgroundtaskmanagementd: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.990027+0100 0x52448d   Activity    0x1243df3            73105  0    backgroundtaskmanagementd: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.991191+0100 0x190086   Activity    0x1244013            28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.991343+0100 0x520758   Activity    0xec8d46             858    0    mdbulkimport: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.991576+0100 0x190086   Activity    0x1244014            28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:43.992943+0100 0x190086   Activity    0x1244015            28628  0    Dock: (BackgroundTaskManagement) BTMManager.userDataDidChange
+2025-12-13 07:49:44.930245+0100 0x524508   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] activating connection: mach=false listener=false peer=true name=com.apple.SetStoreUpdateService.peer[63146].0xc50178000
+2025-12-13 07:49:44.932036+0100 0x524505   Activity    0x1243ec4            73125  0    SetStoreUpdateService: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 07:49:44.932085+0100 0x524505   Activity    0x1243ec5            73125  0    SetStoreUpdateService: (BiomeFoundation) Proxying connection through caller
+2025-12-13 07:49:44.935267+0100 0x524505   Default     0x1243ec5            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178140] activating connection: mach=false listener=false peer=false name=(anonymous)
+2025-12-13 07:49:44.938966+0100 0x524505   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 07:49:45.192768+0100 0x524505   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] invalidated because the client process (pid 63146) either cancelled the connection or exited
+2025-12-13 07:49:45.698013+0100 0x52448d   Default     0x0                  73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] BTMStore: store saved to /var/db/com.apple.backgroundtaskmanagement/BackgroundItems-v13.btm
+2025-12-13 08:07:37.573568+0100 0x52041b   Default     0x0                  64919  0    installd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a101040] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:07:37.621850+0100 0x190086   Error       0x0                  28628  0    Dock: [com.apple.dock:app-state-handler] Launch notification lack value for foreground type key
+2025-12-13 08:07:37.636107+0100 0x3f3a3e   Activity    0xbb6985             54039  0    sharedfilelistd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:37.636455+0100 0x3f3a3e   Activity    0xbb6986             54039  0    sharedfilelistd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:07:37.640724+0100 0x3f3a3e   Error       0x12444c2            54039  0    sharedfilelistd: [com.apple.sharedfilelist:default] ConnectedProcess.initWithConnection: invalid parameter: bundle=(null)
+2025-12-13 08:07:37.640752+0100 0x3f3a3e   Default     0x12444c2            54039  0    sharedfilelistd: (libxpc.dylib) [com.apple.xpc:connection] [0x622068000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:07:37.640814+0100 0x3f3a3e   Default     0x12444c2            54039  0    sharedfilelistd: (libxpc.dylib) [com.apple.xpc:connection] [0x622068000] activating connection: mach=false listener=false peer=true name=com.apple.coreservices.sharedfilelistd.xpc.peer[73155].0x622068000
+2025-12-13 08:07:37.645059+0100 0x524673   Activity    0xbb6987             54039  0    sharedfilelistd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:37.645466+0100 0x524673   Activity    0xbb6988             54039  0    sharedfilelistd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:07:37.649348+0100 0x524673   Error       0x12444c3            54039  0    sharedfilelistd: [com.apple.sharedfilelist:default] ConnectedProcess.initWithConnection: invalid parameter: bundle=(null)
+2025-12-13 08:07:37.649363+0100 0x524673   Default     0x12444c3            54039  0    sharedfilelistd: (libxpc.dylib) [com.apple.xpc:connection] [0x622068000] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:07:37.649433+0100 0x524673   Default     0x12444c3            54039  0    sharedfilelistd: (libxpc.dylib) [com.apple.xpc:connection] [0x622068000] activating connection: mach=false listener=false peer=true name=com.apple.coreservices.sharedfilelistd.xpc.peer[73155].0x622068000
+2025-12-13 08:07:38.295241+0100 0x52041b   Activity    0x12439d9            64919  0    installd: (libsystem_trace.dylib) Activity for state dumps
+2025-12-13 08:07:38.310919+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:38.310921+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 node has changed
+2025-12-13 08:07:38.311036+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:38.311038+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 node has changed
+2025-12-13 08:07:38.311349+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:38.311350+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 node has changed
+2025-12-13 08:07:38.390802+0100 0x52178d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:38.393525+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:registration] LSFORBN: Caller wants reinitialization, updated store from generation 1626614 to 1626819
+2025-12-13 08:07:38.395676+0100 0x523e2e   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:38.395677+0100 0x523e2e   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 node has changed
+2025-12-13 08:07:38.395804+0100 0x523e2e   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:38.395805+0100 0x523e2e   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x1f58 node has changed
+2025-12-13 08:07:38.425584+0100 0x524683   Activity    0x12445b2            392    0    lsd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.425728+0100 0x524683   Activity    0x12445b3            392    0    lsd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.425822+0100 0x524683   Activity    0x12445b4            392    0    lsd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:07:38.426828+0100 0x524683   Activity    0x12445b5            392    0    lsd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.427293+0100 0x524683   Activity    0x12445b6            392    0    lsd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:07:38.429578+0100 0x524681   Activity    0x12445b7            392    0    lsd: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:38.430418+0100 0x524681   Activity    0x12445b8            392    0    lsd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.430561+0100 0x524681   Activity    0x12445b9            392    0    lsd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.430655+0100 0x524681   Activity    0x12445ba            392    0    lsd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:07:38.431591+0100 0x524681   Activity    0x12445bb            392    0    lsd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.432060+0100 0x524681   Activity    0x12445bc            392    0    lsd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:07:38.436045+0100 0x52214d   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:38.436130+0100 0x523e2e   Error       0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:registration] Failed to get unit 8032 from store <private>
+2025-12-13 08:07:38.659668+0100 0x524501   Default     0x1243f42            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.659851+0100 0x524501   Activity    0x1243f52            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.660065+0100 0x524501   Activity    0x1243f53            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.664263+0100 0x524501   Activity    0x1243f54            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.664474+0100 0x524501   Activity    0x1243f55            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.664622+0100 0x524501   Activity    0x1243f56            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.664950+0100 0x524501   Default     0x1243f44            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.664979+0100 0x524501   Default     0x1243f44            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.665006+0100 0x524501   Default     0x1243f44            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.670519+0100 0x524501   Default     0x1243f47            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.670670+0100 0x524501   Activity    0x1243f57            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.670859+0100 0x524501   Activity    0x1243f58            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.673996+0100 0x524501   Activity    0x1243f59            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.674195+0100 0x524501   Activity    0x1243f5a            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.674331+0100 0x524501   Activity    0x1243f5b            65908  0    trustd: (Security) SecKeyVerifySignature
+2025-12-13 08:07:38.674626+0100 0x524501   Default     0x1243f49            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.674653+0100 0x524501   Default     0x1243f49            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:38.674681+0100 0x524501   Default     0x1243f49            65908  0    trustd: [com.apple.securityd:SecError] Malformed anchor records, not an array
+2025-12-13 08:07:39.089881+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f34 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:39.093634+0100 0x5246a1   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.093675+0100 0x52422e   Default     0x0                  28630  2    Finder: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.093967+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, registering new node <FSNode 0xb260e4520> { isDir = y, path = <private> }
+2025-12-13 08:07:39.094510+0100 0x523ad1   Default     0x0                  50933  2    tccd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.110060+0100 0x5244bb   Info        0xfa6fe6             64712  0    neagent: (CoreServicesInternal) [com.apple.FileURL:bookmark] ShouldForceRevocable: false, not a Mac Catalyst app
+2025-12-13 08:07:39.113487+0100 0x524505   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] activating connection: mach=false listener=false peer=true name=com.apple.SetStoreUpdateService.peer[63146].0xc50178000
+2025-12-13 08:07:39.114539+0100 0x524505   Activity    0x1243ec6            73125  0    SetStoreUpdateService: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:07:39.114568+0100 0x524505   Activity    0x1243ec7            73125  0    SetStoreUpdateService: (BiomeFoundation) Proxying connection through caller
+2025-12-13 08:07:39.119818+0100 0x524505   Default     0x1243ec7            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178140] activating connection: mach=false listener=false peer=false name=(anonymous)
+2025-12-13 08:07:39.122361+0100 0x524505   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:07:39.144950+0100 0x5246a1   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.145059+0100 0x5244bb   Error       0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:registration] Failed to get unit 16192 from store <private>
+2025-12-13 08:07:39.145281+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f34 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:39.145295+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: node changed, re-registering <FSNode 0xb262bc040> { isDir = y, path = <private> }
+2025-12-13 08:07:39.146545+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f40 being forced to re-register
+2025-12-13 08:07:39.146607+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f40 being forced to re-register
+2025-12-13 08:07:39.146662+0100 0x5244bb   Info        0xfa6fe7             64712  0    neagent: (CoreServicesInternal) [com.apple.FileURL:bookmark] ShouldForceRevocable: false, not a Mac Catalyst app
+2025-12-13 08:07:39.182842+0100 0x52422e   Default     0x0                  28630  2    Finder: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.182843+0100 0x5246a0   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.182991+0100 0x5244bb   Error       0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:registration] Failed to get unit 16196 from store <private>
+2025-12-13 08:07:39.183112+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f34 mod date changed from Wed Dec 10 09:00:00 2025 to Sat Dec 13 08:07:37 2025
+2025-12-13 08:07:39.183126+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: node changed, re-registering <FSNode 0xb262bf820> { isDir = y, path = <private> }
+2025-12-13 08:07:39.184342+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f44 being forced to re-register
+2025-12-13 08:07:39.184391+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:needs-reg] bundle 0x3f44 being forced to re-register
+2025-12-13 08:07:39.184441+0100 0x5244bb   Info        0xfa6fe8             64712  0    neagent: (CoreServicesInternal) [com.apple.FileURL:bookmark] ShouldForceRevocable: false, not a Mac Catalyst app
+2025-12-13 08:07:39.219578+0100 0x5246a0   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.219619+0100 0x5244bb   Error       0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:registration] Failed to get unit 16200 from store <private>
+2025-12-13 08:07:39.335348+0100 0x5244bb   Default     0x0                  64712  2    neagent: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:07:39.454639+0100 0x5246b8   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:default] registered <private> (status 0, old id 0x3f50) as unit 0x3f58 on behalf of pid 44190
+2025-12-13 08:07:39.487427+0100 0x524409   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] (null)/Unknown Persona:5:4:1:0:_LSServerRegisterItemInfo begin
+2025-12-13 08:07:39.505854+0100 0x524409   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.autoupdate.fba/Unknown Persona:5:5:1:1:Building bundle record for app
+2025-12-13 08:07:39.506395+0100 0x524409   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.autoupdate.fba/Unknown Persona:5:5:2:1:Built bundle record for app
+2025-12-13 08:07:39.507781+0100 0x524409   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:registration] bundle record for <private> will be registered launch-disabled.
+2025-12-13 08:07:39.508473+0100 0x524409   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.autoupdate.fba/Unknown Persona:5:4:2:1:_LSServerRegisterItemInfo result = 0
+2025-12-13 08:07:39.508522+0100 0x524409   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:default] registered <private> (status 0, old id 0x3f54) as unit 0x3f5c on behalf of pid 63146
+2025-12-13 08:07:39.530954+0100 0x5246b6   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] (null)/Unknown Persona:5:4:1:0:_LSServerRegisterItemInfo begin
+2025-12-13 08:07:39.545285+0100 0x5244aa   Error       0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:default] LSStringLocalizer development region English not found in localizations available for bundle <private>
+2025-12-13 08:07:39.547801+0100 0x5246b6   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.errorreporting/Unknown Persona:5:5:1:1:Building bundle record for app
+2025-12-13 08:07:39.548279+0100 0x5246b6   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.errorreporting/Unknown Persona:5:5:2:1:Built bundle record for app
+2025-12-13 08:07:39.549244+0100 0x5246b6   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:registration] bundle record for <private> will be registered launch-disabled.
+2025-12-13 08:07:39.549826+0100 0x5246b6   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.errorreporting/Unknown Persona:5:4:2:1:_LSServerRegisterItemInfo result = 0
+2025-12-13 08:07:39.549872+0100 0x5246b6   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:default] registered <private> (status 0, old id 0x3f58) as unit 0x3f60 on behalf of pid 44190
+2025-12-13 08:07:39.616623+0100 0x5244e3   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] (null)/Unknown Persona:5:4:1:0:_LSServerRegisterItemInfo begin
+2025-12-13 08:07:39.635705+0100 0x5244e3   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.autoupdate.fba/Unknown Persona:5:5:1:1:Building bundle record for app
+2025-12-13 08:07:39.636230+0100 0x5244e3   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.autoupdate.fba/Unknown Persona:5:5:2:1:Built bundle record for app
+2025-12-13 08:07:39.637540+0100 0x5244e3   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:registration] bundle record for <private> will be registered launch-disabled.
+2025-12-13 08:07:39.638418+0100 0x5244e3   Default     0x0                  561    14   lsd: (MobileInstallation) [com.apple.appinstallation:TransactionLog] com.microsoft.autoupdate.fba/Unknown Persona:5:4:2:1:_LSServerRegisterItemInfo result = 0
+2025-12-13 08:07:39.638471+0100 0x5244e3   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:default] registered <private> (status 0, old id 0x3f5c) as unit 0x3f64 on behalf of pid 63146
+2025-12-13 08:07:39.725426+0100 0x5246a9   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4500] activating connection: mach=true listener=false peer=false name=com.apple.cascade.SetChangeRelayService
+2025-12-13 08:07:39.727427+0100 0x52452e   Default     0x0                  65817  3    biomesyncd: (CascadeSets) [com.apple.Biome:BiomeCascade] Handling xpc_event
+2025-12-13 08:07:39.727454+0100 0x5246a9   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:07:39.936200+0100 0x5246a9   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] invalidated because the client process (pid 63146) either cancelled the connection or exited
+2025-12-13 08:07:40.537942+0100 0x524539   Activity    0x12449e5            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.538049+0100 0x524539   Activity    0x12449e6            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.538112+0100 0x524539   Activity    0x12449e7            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.538170+0100 0x524539   Activity    0x12449e8            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.545646+0100 0x524539   Activity    0x12449e9            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.545878+0100 0x524539   Activity    0x12449ea            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.546039+0100 0x524539   Activity    0x12449eb            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.546183+0100 0x524539   Activity    0x12449ec            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.546325+0100 0x524539   Activity    0x12449ed            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.546455+0100 0x524539   Activity    0x12449ee            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.552285+0100 0x5246a2   Activity    0x12449ef            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.552582+0100 0x5246a2   Activity    0x12449f0            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.552772+0100 0x5246a2   Activity    0x12449f1            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.552935+0100 0x5246a2   Activity    0x12449f2            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.553092+0100 0x5246a2   Activity    0x12449f3            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.553234+0100 0x5246a2   Activity    0x12449f4            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.553368+0100 0x5246a2   Activity    0x12449f5            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:07:40.556561+0100 0x524539   Default     0x0                  73142  0    ContainerMetadataExtractor: (libxpc.dylib) [com.apple.xpc:connection] [0x6242c0000] invalidated because the client process (pid 44190) either cancelled the connection or exited
+2025-12-13 08:23:35.793049+0100 0x0        Timesync    0x0                  0      0    === system wallclock time adjusted
+2025-12-13 08:23:35.915101+0100 0x5244e5   Default     0x0                  65890  0    pbs: (libxpc.dylib) [com.apple.xpc:connection] [0x8fc198000] activating connection: mach=false listener=false peer=true name=com.apple.pbs.fetch_services.peer[28630].0x8fc198000
+2025-12-13 08:23:35.916615+0100 0x524734   Default     0x0                  65890  0    pbs: (libxpc.dylib) [com.apple.xpc:connection] [0x8fc198000] invalidated because the client process (pid 28630) either cancelled the connection or exited
+2025-12-13 08:23:36.033248+0100 0x524409   Default     0x1243c2c            561    2    lsd: (CoreServicesStore) [com.apple.coreservicesstore:GC] Writing store (no GC) 0x546284788 with writer 0x16be92300
+2025-12-13 08:23:36.065640+0100 0x524409   Default     0x1243c2c            561    2    lsd: (LaunchServices) [com.apple.launchservices:db] _LSSessionSave: saved database for session <private>
+2025-12-13 08:23:36.075822+0100 0x524137   Default     0x0                  28630  2    Finder: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:23:36.076375+0100 0x5246a3   Default     0x0                  50933  2    tccd: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:23:36.520749+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.SceneKitQLThumbnailExtension : <none>
+2025-12-13 08:23:36.520961+0100 0x5246bd   Activity    0x1244cd3            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.521105+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.OFDThumbnail : <none>
+2025-12-13 08:23:36.521285+0100 0x5246bd   Activity    0x1244cd4            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.521446+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.shortcuts.ThumbnailExtension : <none>
+2025-12-13 08:23:36.521617+0100 0x5246bd   Activity    0x1244cd5            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.521757+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.WatchFaceAlert.ThumbnailExtension : <none>
+2025-12-13 08:23:36.523049+0100 0x5246bd   Activity    0x1244cd6            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.523938+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.TextExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.525105+0100 0x5246bd   Activity    0x1244cd7            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.525363+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.FontExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.526072+0100 0x5246bd   Activity    0x1244cd8            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.526340+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.PackageExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.530076+0100 0x5246bd   Activity    0x1244cd9            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.530712+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.CalendarExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.534757+0100 0x5246bd   Activity    0x1244cda            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.539697+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.OfficeExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.540624+0100 0x5246bd   Activity    0x1244cdb            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.541091+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.WebExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.541736+0100 0x5246bd   Activity    0x1244cdc            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.541947+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.ImageExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.548442+0100 0x5246bd   Activity    0x1244cdd            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.548933+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.ContactExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.550503+0100 0x5246bd   Activity    0x1244cde            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.550953+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.ClippingsExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.552494+0100 0x5246bd   Activity    0x1244cdf            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.552902+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.quicklook.thumbnail.AudiovisualExtension : quicklook-thumbnail-secure
+2025-12-13 08:23:36.558995+0100 0x5246bd   Activity    0x1244d00            64423  0    com.apple.quicklook.ThumbnailsAgent: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:23:36.559548+0100 0x5246bd   Error       0x0                  64423  0    com.apple.quicklook.ThumbnailsAgent: (ExtensionFoundation) [com.apple.extensionkit:discovery] Private sandbox for com.apple.iBooksX.BooksThumbnail : <none>
+2025-12-13 08:23:36.751549+0100 0x5246a9   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] activating connection: mach=false listener=false peer=true name=com.apple.SetStoreUpdateService.peer[63146].0xc50178000
+2025-12-13 08:23:36.752703+0100 0x5246a9   Activity    0x1243ec8            73125  0    SetStoreUpdateService: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:36.752722+0100 0x5246a9   Activity    0x1243ec9            73125  0    SetStoreUpdateService: (BiomeFoundation) Proxying connection through caller
+2025-12-13 08:23:36.849561+0100 0x5246a9   Default     0x1243ec9            73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178140] activating connection: mach=false listener=false peer=false name=(anonymous)
+2025-12-13 08:23:36.851908+0100 0x5246a9   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178140] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:23:37.002672+0100 0x5244c7   Activity    0xec8d47             858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.003602+0100 0x5244c7   Activity    0xec8d48             858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.044750+0100 0x51fdce   Default     0x0                  338    2    mds: (LaunchServices) [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key <private>
+2025-12-13 08:23:37.327544+0100 0x5244c7   Activity    0xec8d49             858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.327805+0100 0x5244c7   Activity    0xec8d4a             858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.380818+0100 0x5244c7   Activity    0xec8d4b             858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.381221+0100 0x5244c7   Activity    0xec8d4c             858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.444502+0100 0x5244c7   Activity    0xec8d4d             858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.448464+0100 0x5244c7   Activity    0xec8d4e             858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.468139+0100 0x5244c7   Activity    0xec8d4f             858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.468495+0100 0x5244c7   Activity    0x1244fd0            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.502593+0100 0x5244c7   Activity    0x1244fd1            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.502770+0100 0x5244c7   Activity    0x1244fd2            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.539834+0100 0x5244c7   Activity    0x1244fd3            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.540238+0100 0x5244c7   Activity    0x1244fd4            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.563082+0100 0x5244c7   Activity    0x1244fd5            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.563618+0100 0x5244c7   Activity    0x1244fd6            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.595635+0100 0x5246af   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4400] activating connection: mach=true listener=false peer=false name=com.apple.cascade.SetChangeRelayService
+2025-12-13 08:23:37.600871+0100 0x52452e   Default     0x0                  65817  3    biomesyncd: (CascadeSets) [com.apple.Biome:BiomeCascade] Handling xpc_event
+2025-12-13 08:23:37.601656+0100 0x5246af   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc500c4400] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:23:37.603856+0100 0x5244c7   Activity    0x1244fd7            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.604267+0100 0x5244c7   Activity    0x1244fd8            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.632115+0100 0x5244c7   Activity    0x1244fd9            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.632383+0100 0x5244c7   Activity    0x1244fda            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.654756+0100 0x5244c7   Activity    0x1244fdb            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.655179+0100 0x5244c7   Activity    0x1244fdc            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.670145+0100 0x5244c7   Activity    0x1244fdd            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.670513+0100 0x5244c7   Activity    0x1244fde            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.694159+0100 0x5244c7   Activity    0x1244fdf            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.694545+0100 0x5244c7   Activity    0x1245040            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.752403+0100 0x5244c7   Activity    0x1245041            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.752922+0100 0x5244c7   Activity    0x1245042            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.784764+0100 0x52450a   Activity    0x1245070            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.786925+0100 0x52450a   Activity    0x1245071            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.791664+0100 0x52450a   Activity    0x1245072            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.794269+0100 0x52450a   Activity    0x1245073            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.796529+0100 0x5244c7   Activity    0x1245043            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.796901+0100 0x5244c7   Activity    0x1245044            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.796903+0100 0x52450a   Activity    0x1245074            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.806028+0100 0x52450a   Activity    0x1245075            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.811284+0100 0x52450a   Activity    0x1245076            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.818596+0100 0x52450a   Activity    0x1245077            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.823752+0100 0x52450a   Activity    0x1245078            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.827243+0100 0x5244c7   Activity    0x1245045            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.827730+0100 0x5244c7   Activity    0x1245046            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.827999+0100 0x52450a   Activity    0x1245079            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.831152+0100 0x52450a   Activity    0x124507a            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.833290+0100 0x52450a   Activity    0x124507b            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.835575+0100 0x52450a   Activity    0x124507c            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.838150+0100 0x52450a   Activity    0x124507d            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.839943+0100 0x52450a   Activity    0x124507e            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.841629+0100 0x52450a   Activity    0x124507f            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.844894+0100 0x52450a   Activity    0x12450a0            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.847778+0100 0x52450a   Activity    0x12450a1            63146  0    siriknowledged: (BiomeFoundation) BMAccessClient.requestAccessToResource: Set
+2025-12-13 08:23:37.854536+0100 0x52450a   Default     0x0                  63146  0    siriknowledged: (libxpc.dylib) [com.apple.xpc:connection] [0x54a109500] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2025-12-13 08:23:37.854656+0100 0x5246a9   Default     0x0                  73125  0    SetStoreUpdateService: (libxpc.dylib) [com.apple.xpc:connection] [0xc50178000] invalidated because the client process (pid 63146) either cancelled the connection or exited
+2025-12-13 08:23:37.857221+0100 0x5244c7   Activity    0x1245047            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.857608+0100 0x5244c7   Activity    0x1245048            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.873515+0100 0x5244c7   Activity    0x1245049            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.873867+0100 0x5244c7   Activity    0x124504a            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.900077+0100 0x5244c7   Activity    0x124504b            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.900595+0100 0x5244c7   Activity    0x124504c            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.900861+0100 0x5244c7   Activity    0x124504d            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.904305+0100 0x5244c7   Activity    0x124504e            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.905914+0100 0x5244c7   Activity    0x124504f            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.921847+0100 0x5244c7   Activity    0x12450d0            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.922233+0100 0x5244c7   Activity    0x12450d1            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.922485+0100 0x5244c7   Activity    0x12450d2            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.925495+0100 0x5244c7   Activity    0x12450d3            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.926841+0100 0x5244c7   Activity    0x12450d4            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.931568+0100 0x52448d   Default     0x0                  73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] -[BTMManagerService listener:shouldAcceptNewConnection:]: connection=<NSXPCConnection: 0xaaa0ecdc0> connection from pid 858 on mach service named com.apple.backgroundtaskmanagement
+2025-12-13 08:23:37.936289+0100 0x52448d   Default     0x0                  73105  0    backgroundtaskmanagementd: (libxpc.dylib) [com.apple.xpc:connection] [0xaaa198500] activating connection: mach=false listener=false peer=true name=com.apple.backgroundtaskmanagement.peer[858].0xaaa198500
+2025-12-13 08:23:37.936650+0100 0x524492   Default     0x0                  73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] registerItem: uid=501, type=spotlight, parentURL=<private>, url=<private>, config=(null)
+2025-12-13 08:23:37.938806+0100 0x524492   Activity    0x1243df4            73105  0    backgroundtaskmanagementd: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.939186+0100 0x524492   Activity    0x1243df5            73105  0    backgroundtaskmanagementd: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.939439+0100 0x524492   Activity    0x1243df6            73105  0    backgroundtaskmanagementd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.942449+0100 0x524492   Activity    0x1243df7            73105  0    backgroundtaskmanagementd: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.943506+0100 0x524492   Activity    0x1243df8            73105  0    backgroundtaskmanagementd: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.948543+0100 0x524492   Default     0x0                  73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:main] registerLaunchItem: found existing item: uuid=EB42C302-52E3-484E-9A8C-E296FC93F29A, name=thunderbird.mdimporter, type=spotlight, disposition=[enabled, allowed, visible, notified], identifier=64.org.mozilla.MDImporter.Thunderbird, url=Contents/Library/Spotlight/thunderbird.mdimporter -- file:///
+2025-12-13 08:23:37.952179+0100 0x5244c7   Activity    0x12450d5            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.952558+0100 0x5244c7   Activity    0x12450d6            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.952852+0100 0x5244c7   Activity    0x12450d7            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.955520+0100 0x5244c7   Activity    0x12450d8            858    0    mdbulkimport: (Security) SecKeyVerifySignature
+2025-12-13 08:23:37.957679+0100 0x5244c7   Activity    0x12450d9            858    0    mdbulkimport: (Security) SecTrustEvaluateIfNecessary
+2025-12-13 08:23:37.959858+0100 0x5244c7   Activity    0x12450da            858    0    mdbulkimport: (libsystem_containermanager.dylib) container_create_or_lookup_path_for_current_user
+2025-12-13 08:23:37.959863+0100 0x5244c7   Activity    0x12450db            858    0    mdbulkimport: (libsystem_containermanager.dylib) container_create_or_lookup_path_for_platform
+2025-12-13 08:23:37.959894+0100 0x5244c7   Default     0x12450db            858    7    mdbulkimport: (libsystem_containermanager.dylib) [com.apple.containermanager:xpc] Requesting container lookup; personaid = -1, type = NOPERSONA, name = <unknown>, origin [pid = 338, personaid = -1], proximate [pid = 338, personaid = -1], class = 2, identifier = <private>, group_identifier = <private>, create = 0, temp = 0, euid = 501, uid = 501
+2025-12-13 08:23:37.959910+0100 0x5244c7   Activity    0x12450dc            858    0    mdbulkimport: (libsystem_containermanager.dylib) container_query_t
+2025-12-13 08:23:37.959935+0100 0x5244c7   Default     0x12450dc            858    7    mdbulkimport: (libsystem_containermanager.dylib) [com.apple.containermanager:query] Query; personaid = -1, type = NOPERSONA, name = <unknown>, origin [pid = 338, personaid = -1], proximate [pid = 338, personaid = -1], euid = 501, uid = 501, class = 2, identifier = [<private>](1), flags = 900000002
+2025-12-13 08:23:37.962966+0100 0x5244c7   Default     0x12450db            858    7    mdbulkimport: (libsystem_containermanager.dylib) [com.apple.containermanager:unspecified] container_query_get_single_result: success
+2025-12-13 08:23:37.962975+0100 0x5244c7   Default     0x12450db            858    7    mdbulkimport: (libsystem_containermanager.dylib) [com.apple.containermanager:unspecified] container_create_or_lookup_path_for_platform: error = ((container_error_t)21) CONTAINER_NOT_FOUND
+2025-12-13 08:40:06.354201+0100 0x524738   Default     0x0                  65890  0    pbs: (libxpc.dylib) [com.apple.xpc:connection] [0x8fc198000] activating connection: mach=false listener=false peer=true name=com.apple.pbs.fetch_services.peer[28630].0x8fc198000
+2025-12-13 08:40:06.355277+0100 0x52485f   Default     0x0                  65890  0    pbs: (libxpc.dylib) [com.apple.xpc:connection] [0x8fc198000] invalidated because the client process (pid 28630) either cancelled the connection or exited
+2025-12-13 08:40:08.501663+0100 0x524681   Default     0x0                  392    2    lsd: (LaunchServices) [com.apple.launchservices:default] LSExceptions shared instance invalidated for timeout.
+2025-12-13 08:40:09.661991+0100 0x524409   Default     0x0                  561    2    lsd: (LaunchServices) [com.apple.launchservices:default] LSExceptions shared instance invalidated for timeout.
+2025-12-13 08:40:23.984756+0100 0x52495a   Default     0x0                  65405  0    symptomsd-diag: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.987304+0100 0x52496a   Default     0x0                  63146  0    siriknowledged: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.987394+0100 0x52496a   Default     0x0                  63146  0    siriknowledged: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.988042+0100 0x52495a   Default     0x0                  65405  0    symptomsd-diag: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.988891+0100 0x4d1c06   Default     0x0                  67260  0    itunescloudd: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.989539+0100 0x4d1c06   Default     0x0                  67260  0    itunescloudd: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.989899+0100 0x524971   Default     0x0                  65242  0    storekitagent: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:23.989953+0100 0x524971   Default     0x0                  65242  0    storekitagent: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: NO
+2025-12-13 08:40:25.396048+0100 0x524959   Default     0x0                  65405  0    symptomsd-diag: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 08:40:25.923392+0100 0x5244cd   Default     0x0                  65242  0    storekitagent: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 08:40:25.923892+0100 0x52450a   Default     0x0                  63146  0    siriknowledged: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 08:40:25.925124+0100 0x4d1c06   Default     0x0                  67260  0    itunescloudd: (ApplePushService) [com.apple.apsd:connection] <private> Delivering connectionStatusChange from apsd: YES
+2025-12-13 08:40:37.597513+0100 0x52496c   Default     0x0                  44190  2    bird: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, _LSBundleCreateNode for bundleID 15728 returned -43
+2025-12-13 08:40:37.633898+0100 0x52496c   Default     0x0                  44190  2    bird: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, _LSBundleCreateNode for bundleID 1728 returned -43
+2025-12-13 08:40:37.656027+0100 0x52496c   Default     0x0                  44190  2    bird: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, _LSBundleCreateNode for bundleID 11856 returned -43
+2025-12-13 08:40:37.659497+0100 0x52496c   Default     0x0                  44190  2    bird: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, _LSBundleCreateNode for bundleID 11872 returned -43
+2025-12-13 08:40:37.661113+0100 0x52496c   Default     0x0                  44190  2    bird: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, _LSBundleCreateNode for bundleID 15920 returned -43
+2025-12-13 08:40:37.705350+0100 0x52496c   Default     0x0                  44190  2    bird: (LaunchServices) [com.apple.launchservices:default] _LSBundleCopyOrCheckNode: cached node not found, _LSBundleCreateNode for bundleID 16024 returned -43
+2025-12-13 08:40:37.741392+0100 0x5246a2   Default     0x0                  73142  0    ContainerMetadataExtractor: (libxpc.dylib) [com.apple.xpc:connection] [0x6242c0000] activating connection: mach=false listener=false peer=true name=com.apple.CloudDocsDaemon.container-metadata-extractor.peer[44190].0x6242c0000
+2025-12-13 08:40:37.777146+0100 0x5249ec   Activity    0x12449f6            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.777386+0100 0x5249ec   Activity    0x12449f7            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.777545+0100 0x5249ec   Activity    0x12449f8            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.777702+0100 0x5249ec   Activity    0x12449f9            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.777865+0100 0x5249ec   Activity    0x12449fa            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.778005+0100 0x5249ec   Activity    0x12449fb            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.778144+0100 0x5249ec   Activity    0x12449fc            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.783563+0100 0x5246a2   Activity    0x12449fd            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.783810+0100 0x5246a2   Activity    0x12449fe            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.783963+0100 0x5246a2   Activity    0x12449ff            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.784125+0100 0x5246a2   Activity    0x1246310            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.784274+0100 0x5246a2   Activity    0x1246311            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.784407+0100 0x5246a2   Activity    0x1246312            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.784534+0100 0x5246a2   Activity    0x1246313            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.791646+0100 0x5249ec   Activity    0x1246314            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.791825+0100 0x5249ec   Activity    0x1246315            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.796821+0100 0x5246a2   Activity    0x1246316            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.797035+0100 0x5246a2   Activity    0x1246317            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.797189+0100 0x5246a2   Activity    0x1246318            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.797330+0100 0x5246a2   Activity    0x1246319            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.797477+0100 0x5246a2   Activity    0x124631a            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.797616+0100 0x5246a2   Activity    0x124631b            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.800844+0100 0x5249ec   Activity    0x124631c            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.800981+0100 0x5249ec   Activity    0x124631d            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.804641+0100 0x5249ec   Activity    0x124631e            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.804772+0100 0x5249ec   Activity    0x124631f            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.804859+0100 0x5249ec   Activity    0x1246320            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.804941+0100 0x5249ec   Activity    0x1246321            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.811500+0100 0x5249ec   Activity    0x1246322            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.811699+0100 0x5249ec   Activity    0x1246323            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.811848+0100 0x5249ec   Activity    0x1246324            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.812002+0100 0x5249ec   Activity    0x1246325            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.812171+0100 0x5249ec   Activity    0x1246326            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.812297+0100 0x5249ec   Activity    0x1246327            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.816767+0100 0x5246a2   Activity    0x1246328            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.816976+0100 0x5246a2   Activity    0x1246329            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.817114+0100 0x5246a2   Activity    0x124632a            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.817259+0100 0x5246a2   Activity    0x124632b            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.817401+0100 0x5246a2   Activity    0x124632c            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.817531+0100 0x5246a2   Activity    0x124632d            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.817655+0100 0x5246a2   Activity    0x124632e            73142  0    ContainerMetadataExtractor: (CoreServicesInternal) CFURLResolveBookmarkData
+2025-12-13 08:40:37.820509+0100 0x5249ec   Default     0x0                  73142  0    ContainerMetadataExtractor: (libxpc.dylib) [com.apple.xpc:connection] [0x6242c0000] invalidated because the client process (pid 44190) either cancelled the connection or exited
+2025-12-13 08:40:39.756468+0100 0x524501   Default     0x0                  65908  0    trustd: (libxpc.dylib) [com.apple.xpc:connection] [0x6b80d0000] invalidated because the client process (pid 73090) either cancelled the connection or exited
+2025-12-13 08:40:39.756519+0100 0x524447   Default     0x0                  392    0    lsd: (libxpc.dylib) [com.apple.xpc:connection] [0x6ded41a40] invalidated because the client process (pid 73090) either cancelled the connection or exited
+2025-12-13 08:57:14.076021+0100 0x520092   Activity    0x46a5c0             28653  0    com.apple.dock.extra: (CoreFoundation) Loading Preferences From User CFPrefsD
+2025-12-13 08:57:14.456024+0100 0x524492   Activity    0x1243df9            73105  0    backgroundtaskmanagementd: Garbage Collection
+2025-12-13 08:57:14.456277+0100 0x524492   Activity    0x1243dfa            73105  0    backgroundtaskmanagementd: (libsystem_info.dylib) Membership API: translate identifier
+2025-12-13 08:57:14.461232+0100 0x524492   Default     0x1243df9            73105  0    backgroundtaskmanagementd: [com.apple.backgroundtaskmanagement:gc] Garbage collection complete.
+2025-12-13 09:08:41.953152+0100 0x5244d8   Default     0x117d7c3            64710  0    extensionkitservice: (ExtensionFoundation) [com.apple.extensionkit:launch] Configuring RBSLaunchContext for extension: `<private>`
+2025-12-13 09:25:17.731690+0100 0x0        Timesync    0x0                  0      0    === system wallclock time adjusted
+2025-12-13 09:25:17.812748+0100 0x524c64   Default     0x123ef1c            64710  0    extensionkitservice: (ExtensionFoundation) [com.apple.extensionkit:launch] Configuring RBSLaunchContext for extension: `<private>`
+2025-12-13 09:25:18.746596+0100 0x524d8a   Default     0x12472ab            73205  0    StocksWidget: (StocksCore) disallowing Apple News content because the current storefront is not supported
+2025-12-13 09:25:18.746604+0100 0x524d8a   Default     0x12472ab            73205  0    StocksWidget: [com.apple.stocks.widget:Widget] Widget news curation is disabled, because no Apple News content is being served
+2025-12-13 09:25:18.747618+0100 0x524d5d   Default     0x12472ab            73205  0    StocksWidget: [com.apple.stocks.widget:OverviewWidget] Fetched 1 headlines for 3 stocks, id=<private>
+2025-12-13 09:25:18.747691+0100 0x524d5d   Default     0x12472ab            73205  0    StocksWidget: [com.apple.stocks.widget:OverviewWidget] Successfully created timeline entry, id=<private>
+2025-12-13 09:25:18.748843+0100 0x524d5d   Default     0x123ef1c            73205  0    StocksWidget: [com.apple.stocks.widget:ReloadPolicyProvider] for date 2025-12-13 08:25:18 +0000, determining next refresh date with quotes (
+    "StocksCore.WidgetQuote(price: Optional(48458.05), priceChange: Optional(-245.96094), marketCapitalization: nil, currencyCode: Optional(\"USD\"), exchangeStatus: StocksCore.ExchangeStatus.closed, exchangeNextOpen: Optional(2025-12-15 14:39:12 +0000))",
+    "StocksCore.WidgetQuote(price: Optional(1596.2875), priceChange: Optional(2.1107178), marketCapitalization: nil, currencyCode: Optional(\"DKK\"), exchangeStatus: StocksCore.ExchangeStatus.closed, exchangeNextOpen: Optional(2025-12-15 08:10:56 +0000))",
+    "StocksCore.WidgetQuote(price: Optional(278.28), priceChange: Optional(0.25), marketCapitalization: Optional(4129783545856.0), currencyCode: Optional(\"USD\"), exchangeStatus: StocksCore.ExchangeStatus.closed, exchangeNextOpen: Optional(2025-12-15 14:41:15 +0000))"
+)
+2025-12-13 09:25:18.748855+0100 0x524d5d   Default     0x123ef1c            73205  0    StocksWidget: [com.apple.stocks.widget:ReloadPolicyProvider] returning current date plus a 7200.0 second interval bounded to next exchange open because exchanges are closed, but showing news in a small widget
+2025-12-13 09:25:18.749504+0100 0x524d5d   Default     0x123ef1c            73205  0    StocksWidget: reload policy created after 2025-12-13 10:25:18 +0000, jittered up to 180.000000 is TimelineReloadPolicy(date: Optional(2025-12-13 10:27:40 +0000))
+2025-12-13 09:25:18.786175+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (libxpc.dylib) [com.apple.xpc:connection] [0xb38b63980] activating connection: mach=false listener=false peer=false name=(anonymous)
+2025-12-13 09:25:18.808657+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (SkyLight) server port 0x00008403, session port 0x00008403
+2025-12-13 09:25:18.808789+0100 0x524d46   Activity    0x1247574            73205  0    StocksWidget: (TCC) TCCAccessRequest() IPC
+2025-12-13 09:25:18.808896+0100 0x524d46   Default     0x1247574            73205  0    StocksWidget: (libxpc.dylib) [com.apple.xpc:connection] [0xb38b0ed00] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2025-12-13 09:25:18.827774+0100 0x524d46   Default     0x1247574            73205  0    StocksWidget: (libxpc.dylib) [com.apple.xpc:connection] [0xb38b0ed00] invalidated after the last release of the connection object
+2025-12-13 09:25:18.848200+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (UIKitCore) [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0xb38b63700> for initial
+2025-12-13 09:25:18.929788+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (AppKit) [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2025-12-13 09:25:18.929829+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (AppKit) [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2025-12-13 09:25:18.931157+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (AppKit) [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2025-12-13 09:25:18.944868+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (libxpc.dylib) [com.apple.xpc:connection] [0xb38b0fe00] activating connection: mach=true listener=false peer=false name=com.apple.fonts
+2025-12-13 09:25:18.948291+0100 0x523aa4   Default     0x123ef1c            28606  0    fontd: (libxpc.dylib) [com.apple.xpc:connection] [0x77a30f340] activating connection: mach=false listener=false peer=true name=com.apple.fonts.peer[73205].0x77a30f340
+2025-12-13 09:25:18.998737+0100 0x524d5d   Default     0x0                  73205  0    StocksWidget: (StocksCore) [com.apple.stocks.widget:WatchlistManager] WatchlistManager performing merge duplicate watchlist operation
+2025-12-13 09:25:18.999038+0100 0x524d5d   Default     0x0                  73205  0    StocksWidget: (StocksCore) fetch watchlist list returned watchlists :<private>
+2025-12-13 09:25:18.999085+0100 0x524d5d   Default     0x0                  73205  0    StocksWidget: (StocksCore) [com.apple.stocks.widget:WatchlistService] fetched 1 watchlists: <private>
+2025-12-13 09:25:18.999373+0100 0x524d5d   Default     0x0                  73205  0    StocksWidget: (StocksCore) [com.apple.stocks.widget:WatchlistManager] WatchlistManager mergeDuplicateWatchlist  all watchlists: [StocksCore.Watchlist(name: "Mine symboler", symbols: ["^DJI", "^OMXC20", "AAPL", "BA", "BRK-B", "DIS", "GE", "HD", "NKE", "SBUX", "OMXC20.CO", "NRDC.CO"], identifier: "watchlist", sortState: StocksCore.WatchlistSortState.manual, displayState: StocksCore.PriceChangeDisplay.currency)]
+2025-12-13 09:25:18.999445+0100 0x524d47   Default     0x0                  73205  0    StocksWidget: (StocksCore) fetch watchlist order returned with watchlistIDs: <private>
+2025-12-13 09:25:18.999474+0100 0x524d47   Default     0x0                  73205  0    StocksWidget: (StocksCore) [com.apple.stocks.widget:WatchlistManager] WatchlistManager mergeDuplicateWatchlist watchlistOrder: ["watchlist"]
+2025-12-13 09:25:18.999543+0100 0x524d47   Default     0x0                  73205  0    StocksWidget: (StocksCore) [com.apple.stocks.widget:WatchlistManager] WatchlistManager mergeDuplicateWatchlist ordered watchlists: [StocksCore.Watchlist(name: "Mine symboler", symbols: ["^DJI", "^OMXC20", "AAPL", "BA", "BRK-B", "DIS", "GE", "HD", "NKE", "SBUX", "OMXC20.CO", "NRDC.CO"], identifier: "watchlist", sortState: StocksCore.WatchlistSortState.manual, displayState: StocksCore.PriceChangeDisplay.currency)]
+2025-12-13 09:25:19.271769+0100 0x524d46   Default     0x123ef1c            73205  5    StocksWidget: (WidgetKit) [com.apple.chrono:timeline] Batch end (ti-f47f56) - success
+2025-12-13 09:25:19.275079+0100 0x524d46   Default     0x123ef1c            73205  0    StocksWidget: (FrontBoardServices) [com.apple.BackBoard:Display] [FBSDisplaySource 1-1] silently connecting raw configuration: <FBSDisplayConfiguration: 0xb38b0fb00; Main-External; mode: "1920x1080@2x 60Hz sRGB SDR">
+2025-12-13 09:56:58.923456+0100 0x524c00   Default     0x0                  65101  0    mediaanalysisd: (libxpc.dylib) [com.apple.xpc:connection] [0xaa4941cc0] activating connection: mach=false listener=false peer=true name=com.apple.bg.system.task.peer[361].0xaa4941cc0
+2025-12-13 09:56:58.975879+0100 0x524c00   Default     0x0                  65101  0    mediaanalysisd: (libxpc.dylib) [com.apple.xpc:connection] [0xaa4941cc0] invalidated because the client process (pid 361) either cancelled the connection or exited
+2025-12-13 09:56:59.342030+0100 0x0        Timesync    0x0                  0      0    === system wallclock time adjusted

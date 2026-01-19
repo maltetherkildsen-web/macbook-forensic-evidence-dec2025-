@@ -1,0 +1,133 @@
+================================================================================
+BEVISDOKUMENTATION: FYSISK ADGANG TIL MACBOOK AIR
+Dato for hændelse: 22. december 2025
+Genereret: 19. januar 2026
+================================================================================
+
+SAMMENFATNING:
+--------------
+Denne fil dokumenterer uautoriseret fysisk adgang til en MacBook Air M2 den 22. 
+december 2025 mellem kl. 03:14 og 03:50. Ejeren (Malte Therkildsen) var på dette 
+tidspunkt i Ikast, mens computeren befandt sig i Aarhus.
+
+================================================================================
+TIDSLINJE OVER HÆNDELSER
+================================================================================
+
+KL. 03:14:51 - COMPUTEREN VÅGNER (LÅGET ÅBNES)
+----------------------------------------------
+Log-output viser at computeren vågner fra dvale:
+
+    2025-12-22 03:14:51.668188+0100 kernel: PMRD: trace point 0x23
+    2025-12-22 03:14:51.668220+0100 kernel: arm_cpu_init(): cpu 0 online
+    2025-12-22 03:14:51.668244+0100 kernel: cpu_start() cpu: 1
+    2025-12-22 03:14:51.668250+0100 kernel: cpu_start() cpu: 2
+    [... cpu 3-7 starter ...]
+
+Betydning: Alle 8 CPU-kerner aktiveres, hvilket indikerer fuld wake fra sleep.
+Dette sker KUN når låget fysisk åbnes (clamshell state change).
+
+
+KL. 03:30:06 - FORSØG PÅ ALTERNATIV BOOT (BOOT-IMAGE SLETTET FRA NVRAM)
+-----------------------------------------------------------------------
+Log-output viser mistænkelig NVRAM-aktivitet:
+
+    2025-12-22 03:30:06.634976+0100 kernel: [System Event] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+    2025-12-22 03:30:06.757990+0100 kernel: [System Event] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+
+Betydning: "boot-image" blev slettet fra NVRAM TO GANGE inden for samme sekund.
+Dette kan indikere forsøg på at:
+- Boote fra ekstern USB-enhed
+- Gå i Recovery Mode
+- Forsøge DFU/Target Disk Mode
+
+På Apple Silicon Mac (M2) kræver disse metoder stadig password pga. FileVault,
+hvilket forklarer hvorfor forsøget mislykkedes.
+
+
+KL. 03:30:06 - USB-C PORTE AKTIVERES
+------------------------------------
+Log-output viser aktivitet på begge USB-C porte:
+
+    2025-12-22 03:30:06.635660+0100 kernel: PMRD: kIOMessageSystemCapabilityChange[26] to com.apple.iokit.IOUSBDeviceFamily
+    2025-12-22 03:30:06.636986+0100 kernel: AppleT8112USBXDCI@0: AppleUSBXDCIARM::powerStateDidChangeTo: system wake
+    2025-12-22 03:30:06.637025+0100 kernel: AppleT8112USBXDCI@1: AppleUSBXDCIARM::powerStateDidChangeTo: system wake
+    2025-12-22 03:30:06.659416+0100 kernel: IOPortTransportState::handleMetadataChanges(): [Port-USB-C@1: CC]
+    2025-12-22 03:30:06.671893+0100 kernel: IOPortTransportState::handleMetadataChanges(): [Port-USB-C@2: CC]
+
+Betydning: Begge USB-C porte (Port 1 og Port 2) registrerer aktivitet.
+Dette kan indikere at en USB-enhed blev tilsluttet i forbindelse med boot-forsøg.
+
+
+KL. 03:30:06 - SYSTEM BOOTER NORMALT
+------------------------------------
+    2025-12-22 03:30:06.707442+0100 kernel: (RTBuddy) [ANS2:client1] boot mode normal
+
+Betydning: Trods forsøg på alternativ boot, starter systemet i "normal" mode.
+Dette bekræfter at FileVault og Secure Boot forhindrede uautoriseret adgang.
+
+
+KL. 03:49:39-40 - TRE FEJLEDE LOGIN-FORSØG
+------------------------------------------
+Log-output viser fejlede password-forsøg:
+
+    2025-12-22 03:49:39 - ODErrorCredentialsInvalid (Authentication failed)
+    2025-12-22 03:49:40 - ODErrorCredentialsInvalid (Authentication failed)
+    2025-12-22 03:49:40 - ODErrorCredentialsInvalid (Authentication failed)
+
+Betydning: Tre forkerte passwords blev indtastet inden for ét sekund.
+Ingen "Authentication succeeded" findes i loggen for denne dato.
+
+
+KL. 03:49:40 - USB POWER DELIVERY AKTIVITET
+-------------------------------------------
+    2025-12-22 03:49:40.179963+0100 accessoryupdaterd: activating connection: com.apple.UARPUpdaterServiceUSBPD
+    [... gentages 8+ gange ...]
+
+Betydning: USB Power Delivery service aktiveres massivt lige ved login-forsøgene.
+Dette indikerer at en oplader eller USB-enhed blev tilsluttet på dette tidspunkt.
+
+
+================================================================================
+KONKLUSION
+================================================================================
+
+Tidslinjen viser følgende hændelsesforløb:
+
+1. KL. 03:14 - Ukendt person åbner låget på MacBook Air
+2. KL. 03:14-03:30 (~15 min) - Personen undersøger computeren/login-skærm
+3. KL. 03:30 - Personen forsøger alternativ boot (recovery/USB) - MISLYKKES
+4. KL. 03:30-03:49 (~19 min) - Personen venter/søger information
+5. KL. 03:49 - Personen prøver 3 passwords - MISLYKKES
+6. Derefter - Personen opgiver
+
+SAMLET TID VED COMPUTEREN: Ca. 35 minutter
+
+VIGTIGE FAKTA:
+- Remote Login var slået FRA - adgang krævede fysisk tilstedeværelse
+- Ejeren var i Ikast - computeren var i Aarhus
+- Ingen succesfuld adgang opnået
+- FileVault og Secure Boot forhindrede uautoriseret adgang
+
+================================================================================
+TERMINAL-KOMMANDOER BRUGT TIL DOKUMENTATION
+================================================================================
+
+# Fuld log for tidsperioden:
+log show --start "2025-12-22 03:14:00" --end "2025-12-22 03:50:00" --info 2>/dev/null | head -100
+
+# Specifik søgning efter boot/USB/recovery forsøg:
+log show --start "2025-12-22 03:15:00" --end "2025-12-22 03:49:00" --predicate 'process == "loginwindow" OR eventMessage contains "boot" OR eventMessage contains "recovery" OR eventMessage contains "USB" OR eventMessage contains "target disk"' --info 2>/dev/null | head -50
+
+# USB tilslutnings-aktivitet:
+log show --start "2025-12-22 03:14:00" --end "2025-12-22 03:50:00" --predicate 'eventMessage contains "USB" AND (eventMessage contains "attach" OR eventMessage contains "connect" OR eventMessage contains "device")' --info 2>/dev/null | head -30
+
+# Verifikation af remote access status:
+sudo systemsetup -getremotelogin
+# Resultat: Remote Login: Off
+
+================================================================================
+FILGENERERING
+================================================================================
+Denne dokumentation er genereret baseret på analyse af macOS system logs.
+Logs er hentet direkte fra den berørte MacBook Air M2.

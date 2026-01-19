@@ -1,0 +1,67 @@
+Timestamp                       Thread     Type        Activity             PID    TTL  
+2025-12-22 03:49:39.908289+0100 0x19a263   Default     0x0                  29232  0    PowerChime: -[PowerChimeController invokeVisualEffect] lightDisplay = 1, _displayIsAwake = 1, _powerMonitor.userIsActive = 1, displayIDForBuiltInDisplay = 1
+2025-12-22 03:49:40.192985+0100 0x19a263   Default     0x0                  29232  0    PowerChime: (AudioToolbox) [com.apple.coreaudio:SpatialMgr] SpatializationManager.cpp:184   Spatial info for binding = Device-BuiltInSpeakerDevice: {
+	App = PowerChime
+	Route = built-in speakers
+	contentType = 'moov'
+	isRunning = 1
+	overrideSpatialMode = 0
+	preferencesVersion = 1
+
+	Spatial preferences: {
+		prefersHeadTrackedSpatialization = 0
+		prefersLossyAudioSources = 0
+		maxSpatializableChannels = 16
+		alwaysSpatialize = 0
+		spatialAudioSourceCount = 1
+		spatialAudioSources = [ 'mlti' ]
+	}
+}
+2025-12-22 03:49:40.263979+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (AudioSessionServer) [com.apple.coreaudio:as_server] AVAudioSessionXPCServer.mm:2667  { "action":"update_running_state", "session":{"ID":"0x32c014","name":"PowerChime(29232)"}, "details":{"deviceUIDs":[],"implicit_category":"MediaPlayback","input_running":false,"output_running":true} }
+2025-12-22 03:49:40.265706+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = NO, Playing = NO, Recording = NO> requesting for shared ownership, didNowPlayingInfoChanged = NO, didCategoryOrModeChange = YES
+2025-12-22 03:49:40.265749+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Category/Mode changed -- The score for sid:0x32c014, PowerChime(29232), 'prim'/com.apple.PowerChime was not correct. Old score = 20
+2025-12-22 03:49:40.265802+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Setting score as 20 for session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = NO, Playing = NO, Recording = NO>
+2025-12-22 03:49:40.266111+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- -[MXCoreSession beginInterruption]: Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = YES, Playing = YES, Recording = NO> is going active
+2025-12-22 03:49:40.266190+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- -[MXCoreSession updateIsPlaying:]: MXCoreSession com.apple.PowerChime with category/mode MediaPlayback/Default and coreSessionID = 19 starting playing
+2025-12-22 03:49:40.267032+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = YES, Playing = YES, Recording = NO> requesting for shared ownership, didNowPlayingInfoChanged = NO, didCategoryOrModeChange = NO
+2025-12-22 03:49:40.267085+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Setting score as 20 for session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = YES, Playing = YES, Recording = NO>
+2025-12-22 03:49:40.267155+0100 0x547f8e   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager shouldRequestForForceHijack]: Found only 1 session={clientName:'sid:0x32c014, PowerChime(29232), 'prim'', displayID:'com.apple.PowerChime'}
+2025-12-22 03:49:40.267250+0100 0x548736   Default     0x0                  812    0    audiomxd: (CoreUtils) [com.apple.bluetooth:BTAudioRoutingRequest] UpdateAudioState CID 0x82E3BFCD audioState Stop apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:40.269394+0100 0x5485a9   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTServicesDaemon] Audio state update Stop apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:40.269447+0100 0x5485bd   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Received audioState Stop apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:40.289810+0100 0x5486cf   Default     0x0                  812    0    audiomxd: (CoreUtils) [com.apple.bluetooth:BTAudioRoutingRequest] UpdateAudioState CID 0x82E3BFCE audioState Start apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:40.304370+0100 0xe9d      Default     0x0                  391    0    coreaudiod: (AudioAnalytics) [com.apple.audioanalytics:carc] Sending message. { reporterID=1679332212809, category=IO, type=error, message=["smallest_buffer_frame_size": Optional(512), "multi_cycle_io_page_faults": Optional(0), "num_continuous_nonzero_io_cycles": Optional(0), "input_device_uid_list": Optional(), "io_cycle": Optional(1), "cause": Optional(SafetyViolationOccurred), "io_buffer_size": Optional(512), "io_cycle_budget": Optional(11354166), "output_device_source_list": Optional(Internal Speaker), "input_device_transport_list": Optional(), "num_continuous_silent_io_cycles": Optional(10), "wg_cycles": Optional(23972438), "output_device_transport_list": Optional(BuiltIn), "time_since_prev_overload": Optional(60628760938083), "io_frame_counter": Optional(512), "scheduler_latency": Optional(18125), "start_time": Optional(8207982093154), "other_page_faults": Optional(0), "wg_instructions": Optional(38891700), "HostApplicationDisplayID": Optional(com.apple.PowerChime), "io_cycle_usage": Optional(1), "other_active_clients": Optional([  ]), "overload_type": Optional(Overload), "io_page_faults_duration": O<…> }
+2025-12-22 03:49:40.353633+0100 0x5485a9   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTServicesDaemon] Audio state update Start apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:40.353679+0100 0x5485bd   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Received audioState Start apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:40.353688+0100 0x5485bd   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Added audio session app com.apple.PowerChime NULL -> 20 count 1
+2025-12-22 03:49:40.353694+0100 0x5485bd   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Updated audio session com.apple.PowerChime 20
+2025-12-22 03:49:41.336841+0100 0x5486cf   Default     0x0                  812    0    audiomxd: (AudioSessionServer) [com.apple.coreaudio:as_server] AVAudioSessionXPCServer.mm:2667  { "action":"update_running_state", "session":{"ID":"0x32c014","name":"PowerChime(29232)"}, "details":{"deviceUIDs":[],"implicit_category":"","input_running":false,"output_running":false} }
+2025-12-22 03:49:41.336870+0100 0x5486cf   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- -[MXCoreSession updateIsPlaying:]: MXCoreSession com.apple.PowerChime with category/mode MediaPlayback/Default and coreSessionID = 19 stopping playing
+2025-12-22 03:49:41.336949+0100 0x5486cf   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- -[MXCoreSession endInterruption:]: Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = NO, Playing = NO, Recording = NO> is going inactive
+2025-12-22 03:49:41.337002+0100 0x5486cf   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = NO, Playing = NO, Recording = NO> requesting for shared ownership, didNowPlayingInfoChanged = NO, didCategoryOrModeChange = NO
+2025-12-22 03:49:41.337078+0100 0x5486cf   Default     0x0                  812    0    audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- -[MXSessionManager requestForSharedOwnership:didNowPlayingInfoChange:didCategoryOrModeChange:]: Setting score as 20 for session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = NO, Playing = NO, Recording = NO>
+2025-12-22 03:49:41.338831+0100 0x54874a   Default     0x0                  812    0    audiomxd: (CoreUtils) [com.apple.bluetooth:BTAudioRoutingRequest] UpdateAudioState CID 0x82E3BFCF audioState Stop apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:41.339558+0100 0x5485a9   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTServicesDaemon] Audio state update Stop apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:41.339580+0100 0x54873a   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Received audioState Stop apps {
+    "com.apple.PowerChime" : 20,
+}
+2025-12-22 03:49:41.339586+0100 0x54873a   Default     0x0                  56286  0    audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Removed audio session app com.apple.PowerChime 20 count 0
+2025-12-22 03:49:41.340341+0100 0x19a263   Default     0x0                  29232  0    PowerChime: -[PowerChimeController playChimeSound]_block_invoke_2 will call ReleaseDisplayWakeAssertion
+2025-12-22 03:49:41.340806+0100 0x548154   Default     0x0                  323    8    powerd: [com.apple.powerd:assertions] Process PowerChime.29232 Released DisplayWake "com.apple.chimeOnAttach" age:00:00:01  id:60129576950 [System: PrevIdle DeclUser SRPrevSleep NetAcc kCPU kDisp]
+2026-01-18 23:21:51.659285+0100 0x5550d3   Default     0x137009f            75612  0    SoftwareUpdateNotificationManager: (login)     Checking App: PowerChime
