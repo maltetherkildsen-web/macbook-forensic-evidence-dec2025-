@@ -1,0 +1,42 @@
+# Wake Events - December 22, 2025, 03:14:51
+# Extracted from macOS Unified Logging System
+# Command: log show --predicate 'eventMessage contains "Wake reason" OR eventMessage contains "cpu_start" OR eventMessage contains "arm_cpu_init"' --start "2025-12-22 03:14:00" --end "2025-12-22 03:50:00"
+
+2025-12-22 03:14:51.668188+0100 kernel: PMRD: trace point 0x23
+2025-12-22 03:14:51.668220+0100 kernel: arm_cpu_init(): cpu 0 online
+2025-12-22 03:14:51.668244+0100 kernel: cpu_start() cpu: 1
+2025-12-22 03:14:51.668250+0100 kernel: cpu_start() cpu: 2
+2025-12-22 03:14:51.668256+0100 kernel: cpu_start() cpu: 3
+2025-12-22 03:14:51.668261+0100 kernel: cpu_start() cpu: 4
+2025-12-22 03:14:51.668267+0100 kernel: cpu_start() cpu: 5
+2025-12-22 03:14:51.668272+0100 kernel: cpu_start() cpu: 6
+2025-12-22 03:14:51.668278+0100 kernel: cpu_start() cpu: 7
+
+2025-12-22 03:14:51.769457+0100 kernel: (AppleTopCaseHIDEventDriver)
+    [HID] [ATC] AppleDeviceManagementHIDEventService::processWakeReason
+    Wake reason: Host (0x01)
+
+2025-12-22 03:14:51.801950+0100 apsd: policy state {
+    clamshelled: YES,
+    inFullWake: NO,
+    wasInFullWake: NO,
+    inDarkWake: YES
+}
+
+2025-12-22 03:14:51.654108+0100 airportd: _PMConnectionHandler:
+    description:'DarkWake:cpu disk net'
+    lastSleepType[0x00000007]/'Deep Idle'
+    hibernateStateFound[1]
+
+# USB-C Port Activity at wake time
+2025-12-22 03:14:51.635559+0100 kernel: AppleT8112USBXDCI@0: AppleUSBXDCIARM::powerStateDidChangeTo: system wake
+2025-12-22 03:14:51.635601+0100 kernel: AppleT8112USBXDCI@1: AppleUSBXDCIARM::powerStateDidChangeTo: system wake
+2025-12-22 03:14:51.646001+0100 kernel: IOPortTransportState::handleMetadataChanges(): [Port-USB-C@2: CC] Handling metadata changes...
+2025-12-22 03:14:51.658390+0100 kernel: IOPortTransportState::handleMetadataChanges(): [Port-USB-C@1: CC] Handling metadata changes...
+
+# ANALYSIS:
+# - "Wake reason: Host (0x01)" indicates local hardware interaction (keyboard/trackpad/lid)
+# - "Wake reason: Network" would indicate Wake-on-LAN - NOT PRESENT
+# - "clamshelled: YES" means lid was closed but system woke anyway
+# - All 8 CPU cores initialized within 90 microseconds - typical for physical wake
+# - USB-C CC (Configuration Channel) handles physical cable detection

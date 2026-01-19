@@ -1,0 +1,53 @@
+# loginwindow Process Activity - December 22, 2025, 03:49:33-40
+# Extracted from macOS Unified Logging System
+# Command: log show --predicate 'process == "loginwindow"' --start "2025-12-22 03:49:00" --end "2025-12-22 03:50:00"
+
+# Initial directory query
+2025-12-22 03:49:33.661847+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:33.669178+0100 loginwindow: (CFOpenDirectory) Retrieve record from node
+2025-12-22 03:49:33.669180+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+
+# First authentication attempt sequence
+2025-12-22 03:49:39.384105+0100 loginwindow: (CFOpenDirectory) Fetch updated record from directory
+2025-12-22 03:49:39.384106+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.384111+0100 loginwindow: (CFOpenDirectory) Set the credentials used for node operations
+2025-12-22 03:49:39.384112+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+2025-12-22 03:49:39.448107+0100 loginwindow: (CFOpenDirectory) Closing a node reference
+
+# Second authentication attempt sequence
+2025-12-22 03:49:39.450331+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.450671+0100 loginwindow: (CFOpenDirectory) Retrieve record from node
+2025-12-22 03:49:39.450672+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+2025-12-22 03:49:39.475536+0100 loginwindow: (CFOpenDirectory) Fetch updated record from directory
+2025-12-22 03:49:39.475538+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.475544+0100 loginwindow: (CFOpenDirectory) Set the credentials used for node operations
+2025-12-22 03:49:39.475550+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+2025-12-22 03:49:39.479031+0100 loginwindow: (CFOpenDirectory) Closing a node reference
+
+# Third authentication attempt sequence
+2025-12-22 03:49:39.650808+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.650825+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+2025-12-22 03:49:39.657299+0100 loginwindow: (CFOpenDirectory) Validate if authentications are allowed for a given record
+2025-12-22 03:49:39.674007+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.674464+0100 loginwindow: (CFOpenDirectory) Retrieve record from node
+2025-12-22 03:49:39.674464+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+2025-12-22 03:49:39.675819+0100 loginwindow: (CFOpenDirectory) Fetch updated record from directory
+2025-12-22 03:49:39.675820+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.675824+0100 loginwindow: (CFOpenDirectory) Set the credentials used for node operations
+2025-12-22 03:49:39.675825+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+2025-12-22 03:49:39.676504+0100 loginwindow: (CFOpenDirectory) Closing a node reference
+2025-12-22 03:49:39.676790+0100 loginwindow: (CFOpenDirectory) Open a given node
+2025-12-22 03:49:39.677120+0100 loginwindow: (CFOpenDirectory) Retrieve record from node
+2025-12-22 03:49:39.677120+0100 loginwindow: (CFOpenDirectory) Querying records from directories
+
+# ANALYSIS:
+# - "loginwindow" is the graphical login screen process on macOS
+# - It displays on the PHYSICAL screen and accepts input from the PHYSICAL keyboard
+# - It is NOT a remote access service
+#
+# If login was via SSH, the process would be "sshd"
+# If login was via Apple Remote Desktop, the process would be "ARDAgent"
+# If login was via Screen Sharing, the process would be "screensharingd"
+#
+# The presence of "loginwindow" as the authentication source indicates
+# the password was entered on the physical login screen.

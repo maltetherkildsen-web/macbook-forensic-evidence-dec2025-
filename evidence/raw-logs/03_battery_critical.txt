@@ -1,0 +1,46 @@
+# Critical Battery Events - December 22, 2025, 03:49:09-18
+# Extracted from macOS Unified Logging System
+# Command: log show --predicate 'eventMessage contains "Critical" OR eventMessage contains "battCap"' --start "2025-12-22 03:49:00" --end "2025-12-22 03:50:00"
+
+# Battery at 0%, no AC power
+2025-12-22 03:49:09.417055+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+2025-12-22 03:49:09.417100+0100 kernel: (RTBuddy) [SMC:battery.cpp:605] Shutdown flags: Battery=1, PMU=0, pwrOut=0 Override=0
+2025-12-22 03:49:09.417121+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+
+2025-12-22 03:49:09.417140+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+# Critical Shutdown Requested - repeats every second
+2025-12-22 03:49:10.395425+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:10.395467+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:11.395519+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:11.395559+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:12.395406+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:12.395440+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:13.397537+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:13.397572+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:14.398284+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:14.398317+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:15.395443+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:15.395463+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:16.396368+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:16.396463+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:17.396455+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:17.396479+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+2025-12-22 03:49:18.396597+0100 kernel: (RTBuddy) [SMC:battery.cpp:1007] Critical Shutdown Requested
+2025-12-22 03:49:18.396615+0100 kernel: (RTBuddy) [SMC:extPwrMac.cpp:321] okBootiBoot=0 okBootAP_OS=0 ACSt=0x00 sel=0 AcPwr=0 fullPwr=0 battCap=0
+
+# ANALYSIS:
+# - "battCap=0" = Battery capacity at 0%
+# - "AcPwr=0" = No AC power connected
+# - "Critical Shutdown Requested" = SMC (System Management Controller) demanding immediate shutdown
+# - Repeated every second for 10 seconds (03:49:09 - 03:49:18)
+# - System was seconds away from forced shutdown due to empty battery
+# - This creates logical context for the subsequent physical charger connection at 03:49:37

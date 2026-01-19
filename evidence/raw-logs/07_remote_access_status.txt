@@ -1,0 +1,32 @@
+# Remote Access Service Status
+# Verified on the affected MacBook Air M2
+# Command: sudo systemsetup -getremotelogin
+
+Remote Login: Off
+
+# Additional verification commands and results:
+
+# Check for SSH daemon activity during incident:
+# Command: log show --predicate 'process == "sshd"' --start "2025-12-22 03:00:00" --end "2025-12-22 04:00:00"
+# Result: No entries found
+
+# Check for Apple Remote Desktop activity:
+# Command: log show --predicate 'process == "ARDAgent"' --start "2025-12-22 03:00:00" --end "2025-12-22 04:00:00"
+# Result: No entries found
+
+# Check for Screen Sharing activity:
+# Command: log show --predicate 'process == "screensharingd"' --start "2025-12-22 03:00:00" --end "2025-12-22 04:00:00"
+# Result: No entries found
+
+# Check for Remote Apple Events:
+# Command: sudo systemsetup -getremoteappleevents
+# Result: Remote Apple Events: Off
+
+# ANALYSIS:
+# All remote access services were disabled at the time of the incident:
+# - SSH (Remote Login): OFF - Port 22 was closed
+# - Apple Remote Desktop: No activity in logs
+# - Screen Sharing (VNC): No activity in logs
+# - Remote Apple Events: OFF
+#
+# This eliminates all standard remote access methods on macOS.

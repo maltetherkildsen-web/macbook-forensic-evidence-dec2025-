@@ -1,0 +1,36 @@
+# Failed Login Attempts - December 22, 2025, 03:49:39-40
+# Extracted from macOS Unified Logging System
+# Command: log show --predicate 'process == "opendirectoryd"' --start "2025-12-22 03:49:00" --end "2025-12-22 03:50:00"
+
+# First failed login attempt
+2025-12-22 03:49:39.819677+0100 opendirectoryd: (PlistFile) [com.apple.opendirectoryd:auth] Verified password for <private> (42EE7787-66D6-40F1-A264-9DD7CC609E69): SecureToken (ODErrorCredentialsInvalid), Shadowhash (ODErrorCredentialsInvalid)
+2025-12-22 03:49:39.820029+0100 opendirectoryd: (PlistFile) [com.apple.opendirectoryd:auth] Authentication failed for <private> (42EE7787-66D6-40F1-A264-9DD7CC609E69): ODErrorCredentialsInvalid
+2025-12-22 03:49:39.820249+0100 opendirectoryd: [com.apple.opendirectoryd:session] ODRecordVerifyPassword failed with result ODErrorCredentialsInvalid
+
+# Second failed login attempt (0.20 seconds later)
+2025-12-22 03:49:40.023561+0100 opendirectoryd: (PlistFile) [com.apple.opendirectoryd:auth] Verified password for <private> (42EE7787-66D6-40F1-A264-9DD7CC609E69): SecureToken (ODErrorCredentialsInvalid), Shadowhash (ODErrorCredentialsInvalid)
+2025-12-22 03:49:40.023977+0100 opendirectoryd: (PlistFile) [com.apple.opendirectoryd:auth] Authentication failed for <private> (42EE7787-66D6-40F1-A264-9DD7CC609E69): ODErrorCredentialsInvalid
+2025-12-22 03:49:40.024168+0100 opendirectoryd: [com.apple.opendirectoryd:session] ODRecordVerifyPassword failed with result ODErrorCredentialsInvalid
+
+# Third failed login attempt (0.56 seconds later)
+2025-12-22 03:49:40.586653+0100 opendirectoryd: (PlistFile) [com.apple.opendirectoryd:auth] Verified password for <private> (42EE7787-66D6-40F1-A264-9DD7CC609E69): SecureToken (ODErrorCredentialsInvalid), Shadowhash (ODErrorCredentialsInvalid)
+2025-12-22 03:49:40.587128+0100 opendirectoryd: (PlistFile) [com.apple.opendirectoryd:auth] Authentication failed for <private> (42EE7787-66D6-40F1-A264-9DD7CC609E69): ODErrorCredentialsInvalid
+2025-12-22 03:49:40.587397+0100 opendirectoryd: [com.apple.opendirectoryd:session] ODRecordVerifyPassword failed with result ODErrorCredentialsInvalid
+
+# TIMING SUMMARY:
+# Attempt 1: 03:49:39.820029
+# Attempt 2: 03:49:40.023977 (+0.20 seconds)
+# Attempt 3: 03:49:40.587128 (+0.56 seconds)
+# Total duration: 0.77 seconds for 3 attempts
+
+# ANALYSIS:
+# - "ODErrorCredentialsInvalid" = Wrong password entered
+# - "SecureToken" and "Shadowhash" both failed = Password did not match any stored credential
+# - User GUID: 42EE7787-66D6-40F1-A264-9DD7CC609E69
+# - opendirectoryd is the authentication daemon that handles all login verification
+# - These attempts were triggered by loginwindow (see 06_loginwindow_activity.txt)
+#
+# The authentication was NOT via:
+# - sshd (SSH) - different process would appear in logs
+# - ARDAgent (Apple Remote Desktop) - different process
+# - screensharingd (Screen Sharing) - different process

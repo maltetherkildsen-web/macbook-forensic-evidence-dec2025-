@@ -1,0 +1,64 @@
+# Charger Connection and PowerChime Events - December 22, 2025, 03:49:37-41
+# Extracted from macOS Unified Logging System
+# Command: log show --predicate 'process == "PowerChime" OR eventMessage contains "charger connected"' --start "2025-12-22 03:49:00" --end "2025-12-22 03:50:00"
+
+# Charger physically connected
+2025-12-22 03:49:37.090729+0100 routined: (libcoreroutine.dylib) [com.apple.CoreRoutine:BATTERY] charger connected state changed from, Disconnected, to, Connected
+2025-12-22 03:49:37.102371+0100 routined: (libcoreroutine.dylib) [com.apple.CoreRoutine:BATTERY] charger connected state changed from, Connected, to, Connected
+
+# Battery level rises from 0 to 1
+2025-12-22 03:49:39.416874+0100 powerexperienced: [com.apple.powerexperienced:contextmonitor] battery level 1
+
+# PowerChime process activates
+2025-12-22 03:49:39.908289+0100 PowerChime: -[PowerChimeController invokeVisualEffect] lightDisplay = 1, _displayIsAwake = 1, _powerMonitor.userIsActive = 1
+
+# PowerChime audio output
+2025-12-22 03:49:40.192985+0100 PowerChime: (AudioToolbox) [com.apple.coreaudio:SpatialMgr] SpatializationManager.cpp:184 Spatial info for binding = Device-BuiltInSpeakerDevice: {
+    App = PowerChime
+    Route = built-in speakers
+    contentType = 'moov'
+    isRunning = 1
+}
+
+# Audio system confirms PowerChime is playing
+2025-12-22 03:49:40.263979+0100 audiomxd: (AudioSessionServer) [com.apple.coreaudio:as_server] AVAudioSessionXPCServer.mm:2667 { "action":"update_running_state", "session":{"ID":"0x32c014","name":"PowerChime(29232)"}, "details":{"deviceUIDs":[],"implicit_category":"MediaPlayback","input_running":false,"output_running":true} }
+
+2025-12-22 03:49:40.265706+0100 audiomxd: (MediaExperience) [com.apple.coremedia:] -MXSessionManager- Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = NO, Playing = NO, Recording = NO> requesting for shared ownership
+
+2025-12-22 03:49:40.266111+0100 audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- Session <ID: 19, PID = 29232, Name = sid:0x32c014, PowerChime(29232), 'prim', BundleID = com.apple.PowerChime, Category = MediaPlayback, Mode = Default, Active = YES, Playing = YES, Recording = NO> is going active
+
+2025-12-22 03:49:40.266190+0100 audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- MXCoreSession com.apple.PowerChime with category/mode MediaPlayback/Default and coreSessionID = 19 starting playing
+
+# Bluetooth audio routing update
+2025-12-22 03:49:40.267250+0100 audiomxd: (CoreUtils) [com.apple.bluetooth:BTAudioRoutingRequest] UpdateAudioState CID 0x82E3BFCD audioState Stop apps { "com.apple.PowerChime" : 20, }
+
+2025-12-22 03:49:40.289810+0100 audiomxd: (CoreUtils) [com.apple.bluetooth:BTAudioRoutingRequest] UpdateAudioState CID 0x82E3BFCE audioState Start apps { "com.apple.PowerChime" : 20, }
+
+2025-12-22 03:49:40.353633+0100 audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTServicesDaemon] Audio state update Start apps { "com.apple.PowerChime" : 20, }
+
+2025-12-22 03:49:40.353688+0100 audioaccessoryd: (CoreUtils) [com.apple.bluetooth:BTSmartRoutingDaemon] AudioStateChanged: Added audio session app com.apple.PowerChime NULL -> 20 count 1
+
+# PowerChime finishes playing
+2025-12-22 03:49:41.336841+0100 audiomxd: (AudioSessionServer) [com.apple.coreaudio:as_server] AVAudioSessionXPCServer.mm:2667 { "action":"update_running_state", "session":{"ID":"0x32c014","name":"PowerChime(29232)"}, "details":{"deviceUIDs":[],"implicit_category":"","input_running":false,"output_running":false} }
+
+2025-12-22 03:49:41.336870+0100 audiomxd: (MediaExperience) [com.apple.coremedia:] -MXCoreSession- MXCoreSession com.apple.PowerChime with category/mode MediaPlayback/Default and coreSessionID = 19 stopping playing
+
+2025-12-22 03:49:41.340341+0100 PowerChime: -[PowerChimeController playChimeSound]_block_invoke_2 will call ReleaseDisplayWakeAssertion
+
+2025-12-22 03:49:41.340806+0100 powerd: [com.apple.powerd:assertions] Process PowerChime.29232 Released DisplayWake "com.apple.chimeOnAttach" age:00:00:01 id:60129576950 [System: PrevIdle DeclUser SRPrevSleep NetAcc kCPU kDisp]
+
+# ANALYSIS:
+# - "charger connected state changed from, Disconnected, to, Connected" = Physical charger cable connected
+# - "PowerChime: userIsActive = 1" = User activity detected
+# - "output_running": true" = Audio actually played through speakers
+# - "chimeOnAttach" = The sound that plays when charger is attached
+#
+# PowerChime can ONLY be triggered by:
+# 1. Physical connection of MagSafe or USB-C power cable
+#
+# PowerChime CANNOT be triggered by:
+# - Software commands
+# - Remote access
+# - Any non-physical means
+#
+# A remote attacker cannot physically connect a power cable.

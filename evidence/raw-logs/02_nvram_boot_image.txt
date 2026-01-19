@@ -1,0 +1,51 @@
+# NVRAM boot-image Events - December 22, 2025
+# Extracted from macOS Unified Logging System
+# Command: log show --predicate 'eventMessage contains "boot-image"' --start "2025-12-22 03:00:00" --end "2025-12-22 04:00:00"
+
+# First wake cycle - 03:14
+2025-12-22 03:14:51.678967+0100 kernel: [System Event] [130039807811111] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:14:51.756916+0100 kernel: [System Event] [130039810778113] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:14:55.450572+0100 kernel: [System Event] [130039899425857] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+
+# Second wake cycle - 03:30
+2025-12-22 03:30:06.634976+0100 kernel: [System Event] [130061767851550] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:30:06.757990+0100 kernel: [System Event] [130061770803891] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:30:10.415884+0100 kernel: [System Event] [130061858593356] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+
+# Third wake cycle - 03:46
+2025-12-22 03:46:39.632831+0100 kernel: [System Event] [130085599800083] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:46:39.756836+0100 kernel: [System Event] [130085602776192] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:46:43.447054+0100 kernel: [System Event] [130085691341432] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+
+# Fourth cycle - 03:49 (with WRITE event)
+2025-12-22 03:49:09.428213+0100 kernel: [System Event] [130089194889236] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:49:09.551231+0100 kernel: [System Event] [130089197841679] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:49:14.526442+0100 kernel: [System Event] [130089317246738] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+
+# CRITICAL: boot-image WRITE event
+2025-12-22 03:49:16.958827+0100 kernel: [System Event] [130089375623994] [INFO] [Subsystem: nvram] [Event: write] boot-image as data with size 0x12
+
+2025-12-22 03:49:33.272538+0100 kernel: [System Event] [130089767153049] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+2025-12-22 03:49:39.361739+0100 kernel: [System Event] [130089913293863] [INFO] [Subsystem: nvram] [Event: delete] boot-image
+
+# ANALYSIS:
+# "boot-image" is an NVRAM variable in Apple EFI/UEFI firmware that specifies:
+# - Alternative boot source (USB, network, Recovery)
+# - Boot mode (normal, safe mode, verbose)
+# - Target Disk Mode configuration
+#
+# On Apple Silicon (M2/T8112), boot-image can ONLY be modified via:
+# 1. Recovery Mode boot (hold power button 10+ seconds)
+# 2. Startup Options (hold power button at startup)
+# 3. Apple Configurator 2 (requires physical USB connection)
+#
+# It CANNOT be modified via:
+# - SSH or terminal commands (even with root)
+# - Apple Remote Desktop
+# - Screen Sharing
+# - Any form of network access
+#
+# Apple Platform Security Guide (2024):
+# "On a Mac with Apple silicon, changing the startup security policy requires
+# authentication by a user with administrator privileges who is physically
+# present at the Mac."

@@ -1,0 +1,97 @@
+# Complete Timeline - December 22, 2025
+# All timestamps in CET (Central European Time, UTC+1)
+
+================================================================================
+                              TIMELINE OF EVENTS
+================================================================================
+
+03:14:51.668    SYSTEM WAKE #1
+                ├─ kernel: arm_cpu_init(): cpu 0 online
+                ├─ kernel: cpu_start() cpu: 1-7 (all 8 cores)
+                ├─ kernel: Wake reason: Host (0x01)
+                ├─ apsd: clamshelled: YES, inDarkWake: YES
+                └─ kernel: Port-USB-C@1: CC, Port-USB-C@2: CC
+
+03:14:51.679    NVRAM
+                └─ kernel: [nvram] [Event: delete] boot-image (2x)
+
+03:14:53.817    SYSTEM SLEEP
+                └─ System returns to sleep
+
+                ─── 15 minute gap ───
+
+03:30:06.635    SYSTEM WAKE #2
+                └─ kernel: Wake reason: Host (0x01)
+
+03:30:06.635    NVRAM ACTIVITY
+                ├─ kernel: [nvram] [Event: delete] boot-image
+                └─ kernel: [nvram] [Event: delete] boot-image
+
+03:30:08.790    SYSTEM SLEEP
+                └─ System returns to sleep
+
+                ─── 16 minute gap ───
+
+03:46:39.633    SYSTEM WAKE #3
+                └─ kernel: Wake reason: Host (0x01)
+
+03:46:39.633    NVRAM
+                └─ kernel: [nvram] [Event: delete] boot-image (2x)
+
+                ─── 2.5 minute gap ───
+
+03:49:09.417    CRITICAL BATTERY STATE
+                ├─ kernel: battCap=0, AcPwr=0
+                └─ kernel: Critical Shutdown Requested
+
+03:49:09-18     REPEATED SHUTDOWN REQUESTS
+                └─ kernel: Critical Shutdown Requested (repeats every second, 10x)
+
+03:49:16.959    NVRAM WRITE
+                └─ kernel: [nvram] [Event: write] boot-image as data with size 0x12
+
+03:49:33.273    NVRAM
+                └─ kernel: [nvram] [Event: delete] boot-image
+
+03:49:33.662    LOGIN WINDOW ACTIVATES
+                └─ loginwindow: (CFOpenDirectory) Open a given node
+
+03:49:37.091    CHARGER CONNECTED
+                └─ routined: charger connected state changed: Disconnected -> Connected
+
+03:49:39.417    BATTERY LEVEL
+                └─ powerexperienced: battery level 1
+
+03:49:39.820    LOGIN ATTEMPT #1
+                └─ opendirectoryd: Authentication failed: ODErrorCredentialsInvalid
+
+03:49:39.908    POWERCHIME
+                └─ PowerChime: userIsActive = 1, displayIsAwake = 1
+
+03:49:40.024    LOGIN ATTEMPT #2
+                └─ opendirectoryd: Authentication failed: ODErrorCredentialsInvalid
+
+03:49:40.264    AUDIO CONFIRMATION
+                └─ audiomxd: "output_running": true (PowerChime sound played)
+
+03:49:40.587    LOGIN ATTEMPT #3
+                └─ opendirectoryd: Authentication failed: ODErrorCredentialsInvalid
+
+03:49:41.337    POWERCHIME ENDS
+                └─ PowerChime: stopping playing
+
+                ─── No further activity recorded ───
+
+================================================================================
+                              SUMMARY STATISTICS
+================================================================================
+
+Total incident duration:        ~35 minutes (03:14:51 - 03:49:41)
+Number of wake events:          4
+Number of boot-image events:    13 deletes, 1 write
+Number of login attempts:       3 (all failed)
+Charger connections:            1
+PowerChime triggers:            1
+Data access achieved:           NO (FileVault encrypted)
+
+================================================================================
